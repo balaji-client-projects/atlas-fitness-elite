@@ -964,7 +964,7 @@ const Home = () => {
                             fontWeight: '900',
                             marginBottom: '0.5rem'
                         }}>
-                            Atlas<span style={{ color: '#bdbdbd' }}>FIT</span>
+                            Atlas <span style={{ color: '#bdbdbd' }}>Fitness Elite</span>
                         </h3>
                         <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6', margin: 0, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
                             <MapPin size={16} style={{ marginTop: '3px', flexShrink: 0 }} />

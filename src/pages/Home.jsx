@@ -316,7 +316,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -347,7 +347,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -374,7 +374,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -401,7 +401,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -428,7 +428,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -456,7 +456,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -483,7 +483,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',
@@ -511,7 +511,7 @@ const Home = () => {
                         <div
                             className="instagram-gallery-item"
                             style={{
-                                aspectRatio: '1/1',
+                                aspectRatio: '3/4',
                                 borderRadius: '12px',
                                 overflow: 'hidden',
                                 cursor: 'pointer',

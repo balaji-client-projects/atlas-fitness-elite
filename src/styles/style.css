@@ -576,8 +576,8 @@ a {
 }
 
 .slider-item {
-    flex: 0 0 400px;
-    height: 300px;
+    flex: 0 0 340px;
+    height: 440px;
     border-radius: var(--radius-lg);
     overflow: hidden;
     position: relative;
@@ -957,8 +957,8 @@ a {
     }
 
     .slider-item {
-        flex: 0 0 300px;
-        height: 250px;
+        flex: 0 0 280px;
+        height: 360px;
     }
 
     .highlight-number {
@@ -1015,8 +1015,8 @@ a {
     }
 
     .slider-item {
-        flex: 0 0 250px;
-        height: 200px;
+        flex: 0 0 240px;
+        height: 320px;
     }
 }
 

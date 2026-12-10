@@ -1304,11 +1304,13 @@
 
 /* Recovery & Enhance Sections */
 .mem-section {
-    background: #000000;
+    background: #111111;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
     padding: 4.5rem 0;
 }
 
 .mem-section--border-top {
+    background: #0a0a0a;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -1404,7 +1406,7 @@
 }
 
 .mem-cta-section {
-    background: #000000;
+    background: #111111;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     padding: 5.5rem 0;
 }

@@ -47,12 +47,6 @@ const Navbar = () => {
                         </Link>
                     </div>
                     <div className="nav-actions">
-                        <img
-                            src="/nav-qr.png"
-                            alt="Scan QR Code"
-                            className="nav-qr-code"
-                            title="Scan QR Code"
-                        />
                         <Link to="/contact" className="btn btn-primary nav-desktop-cta">
                             Join now
                         </Link>

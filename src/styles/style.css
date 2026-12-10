@@ -250,30 +250,9 @@ a {
     font-size: 0.9rem !important;
 }
 
-.nav-qr-code {
-    width: 64px;
-    height: 64px;
-    background: #ffffff;
-    padding: 4px;
-    border-radius: 10px;
-    object-fit: contain;
-    transition: transform var(--transition-fast);
-}
-
-.nav-qr-code:hover {
-    transform: scale(1.06);
-}
-
 @media (max-width: 768px) {
     .nav-desktop-cta {
         display: none !important;
-    }
-
-    .nav-qr-code {
-        width: 44px;
-        height: 44px;
-        padding: 3px;
-        border-radius: 8px;
     }
 }
 

@@ -37,7 +37,7 @@ const Footer = () => {
                                 </svg>
                             </a>
                             <a
-                                href="https://instagram.com/atlasfitnesselite"
+                                href="https://www.instagram.com/atlas_fitness___?jplx=b245NmFqbDFhMHQ2&utm_source=qr"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="social-link"

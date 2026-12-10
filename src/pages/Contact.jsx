@@ -75,7 +75,7 @@ const Contact = () => {
                                     <p>
                                         Atlas Fitness Elite
                                         <br />
-                                        3-4-98/4/204, New Narsina Nagar
+                                        3-4-98/4/204, New Narasimha Nagar
                                         <br />
                                         O Mallapur, Hyderabad
                                         <br />
@@ -420,7 +420,7 @@ const Contact = () => {
                 </div>
                 <div style={{ position: 'relative', width: '100%', height: '500px', overflow: 'hidden' }}>
                     <iframe
-                        src="https://maps.google.com/maps?q=3-4-98/4/204,+New+Narsina+Nagar,+Mallapur,+Hyderabad,+Telangana+500076&z=15&output=embed"
+                        src="https://maps.google.com/maps?q=3-4-98/4/204,+New+Narasimha+Nagar,+Mallapur,+Hyderabad,+Telangana+500076&z=15&output=embed"
                         width="100%"
                         height="100%"
                         style={{ border: 0, filter: 'grayscale(0.2) contrast(1.1)' }}
@@ -453,7 +453,7 @@ const Contact = () => {
                         <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6', margin: 0, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
                             <MapPin size={16} style={{ marginTop: '3px', flexShrink: 0 }} />
                             <span>
-                                3-4-98/4/204, New Narsina Nagar, Mallapur<br />
+                                3-4-98/4/204, New Narasimha Nagar, Mallapur<br />
                                 Hyderabad, Telangana 500076
                             </span>
                         </p>

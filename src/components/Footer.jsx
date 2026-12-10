@@ -92,7 +92,7 @@ const Footer = () => {
                             <li style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
                                 <MapPin size={16} style={{ marginTop: '4px', flexShrink: 0, color: '#bdbdbd' }} />
                                 <span>
-                                    3-4-98/4/204, New Narsina Nagar, Mallapur<br />
+                                    3-4-98/4/204, New Narasimha Nagar, Mallapur<br />
                                     Hyderabad, Telangana 500076
                                 </span>
                             </li>

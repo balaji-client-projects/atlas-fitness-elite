@@ -62,7 +62,7 @@ const Home = () => {
                         playsInline
                     >
                         <source
-                            src="/Realistic_Gym_Equipment_Video_Request.mp4"
+                            src="/Home_Hero.mp4"
                             type="video/mp4"
                         />
                     </video>

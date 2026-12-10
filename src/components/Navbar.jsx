@@ -45,14 +45,14 @@ const Navbar = () => {
                         <Link to="/membership" className={`nav-link ${isActive('/membership') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
                             Membership
                         </Link>
-                        <Link to="/contact" className={`nav-link ${isActive('/contact') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
-                            Join Us
-                        </Link>
                         <Link to="/contact" className="btn btn-primary mobile-join-btn" onClick={() => setIsMobileMenuOpen(false)} style={{ marginTop: '1rem', width: '100%', textAlign: 'center' }}>
                             Join Now
                         </Link>
                     </div>
                     <div className="nav-actions">
+                        <Link to="/contact" className="btn btn-primary nav-desktop-cta">
+                            Join now
+                        </Link>
                         <button
                             className={`mobile-menu-toggle ${isMobileMenuOpen ? 'active' : ''}`}
                             id="mobileMenuToggle"

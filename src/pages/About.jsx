@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { Award, Users, TrendingUp, Lightbulb } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -26,7 +27,7 @@ const About = () => {
             {/* Mission Section */}
             <section className="mission-section">
                 <div className="container">
-                    <div className="mission-content">
+                    <div className="mission-content reveal">
                         <span className="mission-badge">OUR MISSION</span>
                         <h2 className="mission-title">
                             Empowering Transformations Through Expert Guidance & Community Spirit
@@ -43,34 +44,34 @@ const About = () => {
             {/* Values Section */}
             <section className="values-section">
                 <div className="container">
-                    <div className="section-header">
+                    <div className="section-header reveal">
                         <h2 className="section-title">Our Core Values</h2>
                     </div>
                     <div className="values-grid">
-                        <div className="value-card">
-                            <div className="value-icon">🏆</div>
+                        <div className="value-card reveal reveal-delay-1">
+                            <div className="value-icon"><Award size={32} strokeWidth={1.75} /></div>
                             <h3 className="value-title">Excellence</h3>
                             <p className="value-text">
                                 We strive for excellence in every aspect—from our equipment to our coaching
                                 standards.
                             </p>
                         </div>
-                        <div className="value-card">
-                            <div className="value-icon">🤝</div>
+                        <div className="value-card reveal reveal-delay-2">
+                            <div className="value-icon"><Users size={32} strokeWidth={1.75} /></div>
                             <h3 className="value-title">Community</h3>
                             <p className="value-text">
                                 A supportive environment where members motivate each other to reach new heights.
                             </p>
                         </div>
-                        <div className="value-card">
-                            <div className="value-icon">📈</div>
+                        <div className="value-card reveal reveal-delay-3">
+                            <div className="value-icon"><TrendingUp size={32} strokeWidth={1.75} /></div>
                             <h3 className="value-title">Results</h3>
                             <p className="value-text">
                                 Data-driven approach to track and celebrate every milestone in your fitness journey.
                             </p>
                         </div>
-                        <div className="value-card">
-                            <div className="value-icon">💡</div>
+                        <div className="value-card reveal reveal-delay-4">
+                            <div className="value-icon"><Lightbulb size={32} strokeWidth={1.75} /></div>
                             <h3 className="value-title">Innovation</h3>
                             <p className="value-text">
                                 Cutting-edge training methods and continuously evolving programs to keep you engaged.
@@ -274,7 +275,8 @@ const About = () => {
                                     </div>
 
                                     <div style={{
-                                        background: 'linear-gradient(135deg, #ff0033, #cc0029)',
+                                        background: '#1a1a1a',
+                                        border: '1px solid rgba(255,255,255,0.2)',
                                         padding: '1rem',
                                         borderRadius: '10px',
                                         marginTop: '1rem'
@@ -300,22 +302,22 @@ const About = () => {
                             style={{
                                 display: 'inline-block',
                                 padding: '1.2rem 3rem',
-                                background: 'linear-gradient(135deg, #ff0033, #cc0029)',
+                                background: '#0a0a0a',
                                 color: '#fff',
                                 textDecoration: 'none',
                                 borderRadius: '50px',
                                 fontSize: '1.1rem',
                                 fontWeight: '700',
-                                boxShadow: '0 10px 30px rgba(255,0,51,0.3)',
+                                boxShadow: '0 10px 30px rgba(0,0,0,0.25)',
                                 transition: 'all 0.3s ease'
                             }}
                             onMouseEnter={(e) => {
                                 e.currentTarget.style.transform = 'translateY(-3px)';
-                                e.currentTarget.style.boxShadow = '0 15px 40px rgba(255,0,51,0.4)';
+                                e.currentTarget.style.boxShadow = '0 15px 40px rgba(0,0,0,0.35)';
                             }}
                             onMouseLeave={(e) => {
                                 e.currentTarget.style.transform = 'translateY(0)';
-                                e.currentTarget.style.boxShadow = '0 10px 30px rgba(255,0,51,0.3)';
+                                e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.25)';
                             }}
                         >
                             Book Your Free Consultation

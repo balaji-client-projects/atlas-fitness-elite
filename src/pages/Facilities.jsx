@@ -1,5 +1,9 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import {
+    Sparkles, Wind, Droplets, Music, Wifi, Trophy, Activity, Car,
+    Dumbbell, Target, Coffee, Salad, Cake, ChefHat, ShieldCheck
+} from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -11,7 +15,7 @@ const Facilities = () => {
     const equipment = [
         {
             name: 'Free Weights & Dumbbells',
-            image: '/equipment-dumbbells.png',
+            image: '/New images/IMG_2636.JPG.jpeg',
             description: 'Complete range from 5 lbs to 100 lbs',
             benefits: [
                 'Build muscle mass and strength',
@@ -24,7 +28,7 @@ const Facilities = () => {
         },
         {
             name: 'Cardio Zone - Treadmills',
-            image: '/equipment-treadmills.png',
+            image: '/New images/IMG_2627.JPG.jpeg',
             description: 'State-of-the-art running machines with digital tracking',
             benefits: [
                 'Improve cardiovascular health',
@@ -37,7 +41,7 @@ const Facilities = () => {
         },
         {
             name: 'Cable Machines & Functional Trainers',
-            image: '/equipment-cables.png',
+            image: '/New images/IMG_2632.JPG.jpeg',
             description: 'Multi-functional pulley systems for versatile training',
             benefits: [
                 'Constant tension on muscles',
@@ -50,7 +54,7 @@ const Facilities = () => {
         },
         {
             name: 'Power Racks & Squat Cages',
-            image: '/equipment-powerrack.png',
+            image: '/New images/IMG_9954.JPG.jpeg',
             description: 'Heavy-duty strength training stations with safety features',
             benefits: [
                 'Build maximum strength safely',
@@ -63,7 +67,7 @@ const Facilities = () => {
         },
         {
             name: 'Rowing Machines (Ergs)',
-            image: '/gym1.jpg',
+            image: '/New images/IMG_2629.JPG.jpeg',
             description: 'Full-body cardio and strength training equipment',
             benefits: [
                 'Engage 85% of body muscles',
@@ -76,7 +80,7 @@ const Facilities = () => {
         },
         {
             name: 'Leg Press & Lower Body Machines',
-            image: '/gym2.jpg',
+            image: '/New images/IMG_2634.JPG.jpeg',
             description: 'Specialized equipment for powerful leg development',
             benefits: [
                 'Build strong, muscular legs',
@@ -89,7 +93,7 @@ const Facilities = () => {
         },
         {
             name: 'Olympic Barbells & Plates',
-            image: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800',
+            image: '/New images/IMG_2628.JPG.jpeg',
             description: 'Professional-grade barbells and bumper plates',
             benefits: [
                 'Build explosive strength',
@@ -102,7 +106,7 @@ const Facilities = () => {
         },
         {
             name: 'Battle Ropes & Functional Equipment',
-            image: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800',
+            image: '/New images/IMG_2635.JPG.jpeg',
             description: 'Dynamic training tools for functional fitness',
             benefits: [
                 'High-intensity calorie burn',
@@ -115,7 +119,7 @@ const Facilities = () => {
         },
         {
             name: 'Benches & Lifting Platforms',
-            image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800',
+            image: '/New images/IMG_2630.JPG.jpeg',
             description: 'Adjustable benches and rubber lifting platforms',
             benefits: [
                 'Versatile exercise options',
@@ -128,7 +132,7 @@ const Facilities = () => {
         },
         {
             name: 'Resistance Bands & Mobility Tools',
-            image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800',
+            image: '/New images/IMG_2631.JPG.jpeg',
             description: 'Recovery and flexibility enhancement equipment',
             benefits: [
                 'Improve flexibility and mobility',
@@ -143,42 +147,42 @@ const Facilities = () => {
 
     const amenities = [
         {
-            icon: '🚿',
+            icon: <Sparkles size={28} strokeWidth={1.75} />,
             title: 'Premium Locker Rooms',
             description: 'Spacious changing facilities with secure lockers, hot showers, and grooming stations'
         },
         {
-            icon: '❄️',
+            icon: <Wind size={28} strokeWidth={1.75} />,
             title: 'Climate Controlled',
             description: 'Advanced HVAC system maintaining perfect temperature year-round for optimal training'
         },
         {
-            icon: '💧',
+            icon: <Droplets size={28} strokeWidth={1.75} />,
             title: 'Hydration Stations',
             description: 'Filtered water fountains and refill stations throughout the facility'
         },
         {
-            icon: '🎵',
+            icon: <Music size={28} strokeWidth={1.75} />,
             title: 'Motivational Sound System',
             description: 'Premium audio setup with energizing playlists to fuel your workouts'
         },
         {
-            icon: '📱',
+            icon: <Wifi size={28} strokeWidth={1.75} />,
             title: 'Wi-Fi & Charging',
             description: 'High-speed internet and charging stations for your convenience'
         },
         {
-            icon: '🏆',
+            icon: <Trophy size={28} strokeWidth={1.75} />,
             title: 'Achievement Wall',
             description: 'Celebrate member milestones and personal records with our community board'
         },
         {
-            icon: '🧘',
+            icon: <Activity size={28} strokeWidth={1.75} />,
             title: 'Recovery Zone',
             description: 'Designated area with foam rollers, massage guns, and stretching stations'
         },
         {
-            icon: '🚗',
+            icon: <Car size={28} strokeWidth={1.75} />,
             title: 'Valet Parking',
             description: 'Hassle-free complimentary valet service for all premium members'
         },
@@ -235,16 +239,16 @@ const Facilities = () => {
                         {equipment.map((item, index) => (
                             <div
                                 key={index}
-                                className="equipment-grid-item"
+                                className="equipment-grid-item reveal"
                                 style={{
                                     display: 'grid',
                                     gridTemplateColumns: '1fr 1fr',
                                     gap: '3rem',
                                     alignItems: 'center',
-                                    background: 'linear-gradient(135deg, #1a1a1a, #0f0f0f)',
+                                    background: '#0d0d0d',
                                     padding: '3rem',
                                     borderRadius: '20px',
-                                    border: '1px solid rgba(255,0,51,0.2)'
+                                    border: '1px solid rgba(255,255,255,0.14)'
                                 }}
                             >
                                 <div style={{ order: index % 2 === 0 ? 1 : 2 }}>
@@ -256,7 +260,7 @@ const Facilities = () => {
                                             height: '400px',
                                             objectFit: 'cover',
                                             borderRadius: '15px',
-                                            boxShadow: '0 10px 40px rgba(255,0,51,0.3)'
+                                            boxShadow: '0 10px 40px rgba(0,0,0,0.6)'
                                         }}
                                     />
                                 </div>
@@ -265,7 +269,7 @@ const Facilities = () => {
                                     <h3 className="equipment-title" style={{
                                         fontSize: '2.2rem',
                                         fontWeight: '900',
-                                        color: '#ff0033',
+                                        color: '#ffffff',
                                         marginBottom: '1rem'
                                     }}>
                                         {item.name}
@@ -280,8 +284,8 @@ const Facilities = () => {
                                     </p>
 
                                     <div style={{ marginBottom: '2rem' }}>
-                                        <h4 style={{ color: '#fff', fontSize: '1.3rem', marginBottom: '1rem', fontWeight: '700' }}>
-                                            💪 Benefits:
+                                        <h4 style={{ color: '#fff', fontSize: '1.3rem', marginBottom: '1rem', fontWeight: '700', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                            <Dumbbell size={20} strokeWidth={1.75} /> Benefits:
                                         </h4>
                                         <ul style={{ listStyle: 'none', padding: 0 }}>
                                             {item.benefits.map((benefit, i) => (
@@ -297,7 +301,7 @@ const Facilities = () => {
                                                     <span style={{
                                                         position: 'absolute',
                                                         left: 0,
-                                                        color: '#00d4ff'
+                                                        color: '#ffffff'
                                                     }}>✓</span>
                                                     {benefit}
                                                 </li>
@@ -306,10 +310,10 @@ const Facilities = () => {
                                     </div>
 
                                     <div>
-                                        <h4 style={{ color: '#fff', fontSize: '1.3rem', marginBottom: '1rem', fontWeight: '700' }}>
-                                            🎯 Perfect For:
+                                        <h4 style={{ color: '#fff', fontSize: '1.3rem', marginBottom: '1rem', fontWeight: '700', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                            <Target size={20} strokeWidth={1.75} /> Perfect For:
                                         </h4>
-                                        <p style={{ color: '#a0e7ff', lineHeight: '1.8', fontSize: '1.05rem' }}>
+                                        <p style={{ color: '#bdbdbd', lineHeight: '1.8', fontSize: '1.05rem' }}>
                                             {item.uses}
                                         </p>
                                     </div>
@@ -321,7 +325,7 @@ const Facilities = () => {
             </section>
 
             {/* Atlas Fuel Café Section */}
-            <section style={{ padding: '5rem 0', background: '#fff' }}>
+            <section style={{ padding: '5rem 0', background: '#050505', borderTop: '1px solid rgba(255,255,255,0.1)', borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
                 <div className="container">
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '4rem', alignItems: 'center' }}>
                         <div>
@@ -330,44 +334,45 @@ const Facilities = () => {
                                 alt="Atlas Fuel & Recovery Café"
                                 style={{
                                     width: '100%',
-                                    borderRadius: '20px',
-                                    boxShadow: '0 20px 60px rgba(0,0,0,0.15)'
+                                    borderRadius: '12px',
+                                    border: '1px solid rgba(255,255,255,0.12)',
+                                    boxShadow: '0 20px 60px rgba(0,0,0,0.5)'
                                 }}
                             />
                         </div>
                         <div>
-                            <span style={{ color: '#ff0033', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase', display: 'block', marginBottom: '1rem' }}>
+                            <span style={{ color: '#888888', fontWeight: '600', fontSize: '0.85rem', letterSpacing: '3px', textTransform: 'uppercase', display: 'block', marginBottom: '0.75rem' }}>
                                 Videshi Standards, Desi Taste
                             </span>
-                            <h2 style={{ fontSize: '3rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '1.5rem', lineHeight: '1.1' }}>
+                            <h2 style={{ fontSize: '2.8rem', fontWeight: '800', color: '#ffffff', marginBottom: '1.5rem', lineHeight: '1.1', letterSpacing: '-0.5px' }}>
                                 Atlas Fuel Café
                             </h2>
-                            <p style={{ fontSize: '1.1rem', color: '#555', marginBottom: '2rem', lineHeight: '1.6' }}>
-                                Experience the perfect blend of International nutrition and <strong>Desi Swad</strong>.
+                            <p style={{ fontSize: '1.05rem', color: '#9e9e9e', marginBottom: '2rem', lineHeight: '1.7' }}>
+                                Experience the perfect blend of International nutrition and <strong style={{ color: '#ffffff' }}>Desi Swad</strong>.
                                 Our UK-trained chefs know that deep down, we all crave that authentic taste.
-                                We bring you <strong>Ghar-style</strong> meals with a scientific twist zero insulin spikes, 100% taste.
+                                We bring you <strong style={{ color: '#ffffff' }}>Ghar-style</strong> meals with a scientific twist zero insulin spikes, 100% taste.
                             </p>
 
-                            <ul style={{ display: 'grid', gap: '1rem' }}>
-                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1.05rem', color: '#333', borderBottom: '1px solid #eee', paddingBottom: '0.5rem' }}>
-                                    <span style={{ color: '#ff0033', fontSize: '1.2rem' }}>☕</span>
-                                    <span><strong>Kadak Chai & Gourmet Coffee:</strong> The kick you need, without the sugar crash.</span>
+                            <ul style={{ display: 'grid', gap: '1rem', listStyle: 'none', padding: 0 }}>
+                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1rem', color: '#cccccc', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.75rem' }}>
+                                    <Coffee size={20} strokeWidth={1.75} style={{ color: '#ffffff', flexShrink: 0 }} />
+                                    <span><strong style={{ color: '#ffffff' }}>Kadak Chai & Gourmet Coffee:</strong> The kick you need, without the sugar crash.</span>
                                 </li>
-                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1.05rem', color: '#333', borderBottom: '1px solid #eee', paddingBottom: '0.5rem' }}>
-                                    <span style={{ color: '#ff0033', fontSize: '1.2rem' }}>🥗</span>
-                                    <span><strong>Desi Power Bowls:</strong> High protein Paneer Tikka, Soya Chaap & Grilled Chicken.</span>
+                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1rem', color: '#cccccc', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.75rem' }}>
+                                    <Salad size={20} strokeWidth={1.75} style={{ color: '#ffffff', flexShrink: 0 }} />
+                                    <span><strong style={{ color: '#ffffff' }}>Desi Power Bowls:</strong> High protein Paneer Tikka, Soya Chaap & Grilled Chicken.</span>
                                 </li>
-                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1.05rem', color: '#333', borderBottom: '1px solid #eee', paddingBottom: '0.5rem' }}>
-                                    <span style={{ color: '#ff0033', fontSize: '1.2rem' }}>�</span>
-                                    <span><strong>Guilt Free Mithai:</strong> Cakes & Indian Sweets made with Monk Fruit (Zero Sugar).</span>
+                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1rem', color: '#cccccc', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.75rem' }}>
+                                    <Cake size={20} strokeWidth={1.75} style={{ color: '#ffffff', flexShrink: 0 }} />
+                                    <span><strong style={{ color: '#ffffff' }}>Guilt Free Mithai:</strong> Cakes & Indian Sweets made with Monk Fruit (Zero Sugar).</span>
                                 </li>
-                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1.05rem', color: '#333', borderBottom: '1px solid #eee', paddingBottom: '0.5rem' }}>
-                                    <span style={{ color: '#ff0033', fontSize: '1.2rem' }}>👨‍🍳</span>
-                                    <span><strong>Global Experience, Local Masala:</strong> Crafted by Expert UK Chefs.</span>
+                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1rem', color: '#cccccc', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.75rem' }}>
+                                    <ChefHat size={20} strokeWidth={1.75} style={{ color: '#ffffff', flexShrink: 0 }} />
+                                    <span><strong style={{ color: '#ffffff' }}>Global Experience, Local Masala:</strong> Crafted by Expert UK Chefs.</span>
                                 </li>
-                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1.05rem', color: '#333' }}>
-                                    <span style={{ color: '#ff0033', fontSize: '1.2rem' }}>🏥</span>
-                                    <span><strong>Shuddh & Safe:</strong> Medical Grade Purity & Hygiene Standards.</span>
+                                <li style={{ display: 'flex', alignItems: 'center', gap: '12px', fontSize: '1rem', color: '#cccccc' }}>
+                                    <ShieldCheck size={20} strokeWidth={1.75} style={{ color: '#ffffff', flexShrink: 0 }} />
+                                    <span><strong style={{ color: '#ffffff' }}>Shuddh & Safe:</strong> Medical Grade Purity & Hygiene Standards.</span>
                                 </li>
                             </ul>
                         </div>
@@ -376,10 +381,10 @@ const Facilities = () => {
             </section>
 
             {/* Facility Features */}
-            <section style={{ padding: '5rem 0', background: '#f5f5f5' }}>
+            <section style={{ padding: '5rem 0', background: '#000000' }}>
                 <div className="container">
-                    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-                        <h2 style={{ fontSize: '3rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '1rem' }}>
+                    <div className="reveal" style={{ textAlign: 'center', marginBottom: '4rem' }}>
+                        <h2 style={{ fontSize: '2.8rem', fontWeight: '800', color: '#ffffff', marginBottom: '1rem', letterSpacing: '-0.5px' }}>
                             Additional Amenities
                         </h2>
                     </div>
@@ -392,22 +397,29 @@ const Facilities = () => {
                         {amenities.map((amenity, index) => (
                             <div
                                 key={index}
+                                className="reveal"
                                 style={{
-                                    background: '#fff',
-                                    padding: '2.5rem',
-                                    borderRadius: '15px',
+                                    background: '#0b0b0b',
+                                    padding: '2.25rem',
+                                    borderRadius: '12px',
+                                    border: '1px solid rgba(255,255,255,0.12)',
                                     textAlign: 'center',
-                                    boxShadow: '0 5px 20px rgba(0,0,0,0.1)',
-                                    transition: 'transform 0.3s ease'
+                                    transition: 'transform 0.3s ease, border-color 0.3s ease'
                                 }}
-                                onMouseEnter={(e) => e.currentTarget.style.transform = 'translateY(-10px)'}
-                                onMouseLeave={(e) => e.currentTarget.style.transform = 'translateY(0)'}
+                                onMouseEnter={(e) => {
+                                    e.currentTarget.style.transform = 'translateY(-4px)';
+                                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.35)';
+                                }}
+                                onMouseLeave={(e) => {
+                                    e.currentTarget.style.transform = 'translateY(0)';
+                                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.12)';
+                                }}
                             >
-                                <div style={{ fontSize: '4rem', marginBottom: '1rem' }}>{amenity.icon}</div>
-                                <h3 style={{ fontSize: '1.5rem', fontWeight: '800', color: '#0a0a0a', marginBottom: '1rem' }}>
+                                <div className="facility-icon">{amenity.icon}</div>
+                                <h3 style={{ fontSize: '1.35rem', fontWeight: '700', color: '#ffffff', marginBottom: '0.75rem' }}>
                                     {amenity.title}
                                 </h3>
-                                <p style={{ color: '#666', lineHeight: '1.7' }}>
+                                <p style={{ color: '#9e9e9e', lineHeight: '1.7', fontSize: '0.95rem' }}>
                                     {amenity.description}
                                 </p>
                             </div>

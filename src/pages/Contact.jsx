@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { MapPin, Phone, Mail, Clock, Globe, Target, CalendarCheck, MessageSquare } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -68,7 +69,7 @@ const Contact = () => {
                             <h3>Get in Touch</h3>
 
                             <div className="info-item">
-                                <div className="info-icon">📍</div>
+                                <div className="info-icon"><MapPin size={22} strokeWidth={1.75} /></div>
                                 <div className="info-content">
                                     <h4>Location</h4>
                                     <p>
@@ -84,7 +85,7 @@ const Contact = () => {
                             </div>
 
                             <div className="info-item">
-                                <div className="info-icon">📞</div>
+                                <div className="info-icon"><Phone size={22} strokeWidth={1.75} /></div>
                                 <div className="info-content">
                                     <h4>Phone</h4>
                                     <p>
@@ -98,7 +99,7 @@ const Contact = () => {
                             </div>
 
                             <div className="info-item">
-                                <div className="info-icon">✉️</div>
+                                <div className="info-icon"><Mail size={22} strokeWidth={1.75} /></div>
                                 <div className="info-content">
                                     <h4>Email</h4>
                                     <p>
@@ -110,7 +111,7 @@ const Contact = () => {
                             </div>
 
                             <div className="info-item">
-                                <div className="info-icon">⏰</div>
+                                <div className="info-icon"><Clock size={22} strokeWidth={1.75} /></div>
                                 <div className="info-content">
                                     <h4>Operating Hours</h4>
                                     <p>
@@ -124,7 +125,7 @@ const Contact = () => {
                             </div>
 
                             <div className="info-item">
-                                <div className="info-icon">🌐</div>
+                                <div className="info-icon"><Globe size={22} strokeWidth={1.75} /></div>
                                 <div className="info-content">
                                     <h4>Connect With Us</h4>
                                     <div className="social-links" style={{ marginTop: '1rem' }}>
@@ -231,11 +232,11 @@ const Contact = () => {
 
                             <div style={{ marginTop: '2rem', textAlign: 'center', color: '#999' }}>
                                 <h4 style={{ color: '#fff', marginBottom: '1rem' }}>What Happens Next?</h4>
-                                <ul style={{ listStyle: 'none', padding: 0, lineHeight: '2' }}>
-                                    <li>📧 You'll receive a confirmation email</li>
-                                    <li>📞 Our team will contact you within 24 hours</li>
-                                    <li>🎯 We'll discuss your goals and recommend the perfect plan</li>
-                                    <li>🆓 Schedule your complimentary trial session</li>
+                                <ul style={{ listStyle: 'none', padding: 0, lineHeight: '2', textAlign: 'left', display: 'inline-block' }}>
+                                    <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><Mail size={16} /> You'll receive a confirmation email</li>
+                                    <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><Phone size={16} /> Our team will contact you within 24 hours</li>
+                                    <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><Target size={16} /> We'll discuss your goals and recommend the perfect plan</li>
+                                    <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><CalendarCheck size={16} /> Schedule your complimentary trial session</li>
                                 </ul>
                             </div>
                         </div>
@@ -244,21 +245,21 @@ const Contact = () => {
             </section>
 
             {/* FAQ Section */}
-            <section style={{ padding: '5rem 0', background: '#f5f5f5' }}>
+            <section style={{ padding: '5rem 0', background: '#050505', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                 <div className="container">
                     <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-                        <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700', letterSpacing: '2px', marginBottom: '0.5rem' }}>
+                        <p style={{ color: '#888888', fontSize: '0.8rem', fontWeight: '600', letterSpacing: '3px', marginBottom: '0.5rem' }}>
                             GOT QUESTIONS?
                         </p>
-                        <h2 style={{ fontSize: '3rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '1rem' }}>
+                        <h2 style={{ fontSize: '2.8rem', fontWeight: '800', color: '#ffffff', marginBottom: '1rem', letterSpacing: '-0.5px' }}>
                             Frequently Asked Questions
                         </h2>
-                        <p style={{ fontSize: '1.2rem', color: '#666' }}>
+                        <p style={{ fontSize: '1.1rem', color: '#9e9e9e' }}>
                             Everything you need to know before starting your fitness journey
                         </p>
                     </div>
 
-                    <div style={{ maxWidth: '900px', margin: '0 auto' }}>
+                    <div className="faq-grid">
                         {[
                             {
                                 q: "Do I need prior fitness experience to join?",
@@ -312,83 +313,95 @@ const Contact = () => {
                             <div
                                 key={index}
                                 style={{
-                                    background: '#fff',
+                                    background: '#0d0d0d',
                                     padding: '2rem',
-                                    borderRadius: '12px',
-                                    marginBottom: '1.5rem',
-                                    boxShadow: '0 4px 15px rgba(0,0,0,0.08)',
-                                    borderLeft: '4px solid #ff0033',
+                                    borderRadius: '10px',
+                                    border: '1px solid rgba(255,255,255,0.1)',
+                                    borderLeft: '3px solid #ffffff',
                                     transition: 'all 0.3s ease'
                                 }}
                                 onMouseEnter={(e) => {
-                                    e.currentTarget.style.transform = 'translateX(10px)';
-                                    e.currentTarget.style.boxShadow = '0 6px 25px rgba(255,0,51,0.15)';
+                                    e.currentTarget.style.transform = 'translateY(-4px)';
+                                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.35)';
                                 }}
                                 onMouseLeave={(e) => {
-                                    e.currentTarget.style.transform = 'translateX(0)';
-                                    e.currentTarget.style.boxShadow = '0 4px 15px rgba(0,0,0,0.08)';
+                                    e.currentTarget.style.transform = 'translateY(0)';
+                                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)';
                                 }}
                             >
                                 <h3 style={{
-                                    fontSize: '1.3rem',
-                                    fontWeight: '800',
-                                    color: '#0a0a0a',
-                                    marginBottom: '1rem',
+                                    fontSize: '1.2rem',
+                                    fontWeight: '700',
+                                    color: '#ffffff',
+                                    marginBottom: '0.85rem',
                                     display: 'flex',
                                     alignItems: 'center',
-                                    gap: '0.8rem'
+                                    gap: '0.75rem'
                                 }}>
-                                    <span style={{ color: '#ff0033', fontSize: '1.5rem' }}>Q{index + 1}.</span>
+                                    <span style={{ color: '#888888', fontSize: '1.1rem' }}>Q{index + 1}.</span>
                                     {faq.q}
                                 </h3>
-                                <p style={{ color: '#666', lineHeight: '1.8', fontSize: '1.05rem', paddingLeft: '2.5rem' }}>
+                                <p style={{ color: '#9e9e9e', lineHeight: '1.75', fontSize: '1rem', paddingLeft: '2.25rem' }}>
                                     {faq.a}
                                 </p>
                             </div>
                         ))}
                     </div>
 
-                    <div style={{ textAlign: 'center', marginTop: '3rem', padding: '2rem', background: '#fff', borderRadius: '15px' }}>
-                        <h3 style={{ fontSize: '1.5rem', fontWeight: '800', color: '#0a0a0a', marginBottom: '1rem' }}>
+                    <div style={{ textAlign: 'center', marginTop: '3rem', padding: '2.5rem', background: '#0d0d0d', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '12px' }}>
+                        <h3 style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff', marginBottom: '0.75rem' }}>
                             Still Have Questions?
                         </h3>
-                        <p style={{ color: '#666', marginBottom: '1.5rem' }}>
+                        <p style={{ color: '#9e9e9e', marginBottom: '1.5rem' }}>
                             Our team is here to help! Reach out via WhatsApp, call, or fill the form above.
                         </p>
                         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                             <a
                                 href="tel:+919988229441"
                                 style={{
-                                    padding: '1rem 2rem',
-                                    background: '#ff0033',
-                                    color: '#fff',
+                                    padding: '0.9rem 2rem',
+                                    background: '#ffffff',
+                                    color: '#000000',
                                     textDecoration: 'none',
-                                    borderRadius: '8px',
+                                    borderRadius: '9999px',
                                     fontWeight: '700',
+                                    display: 'inline-flex',
+                                    alignItems: 'center',
+                                    gap: '8px',
                                     transition: 'all 0.3s ease'
                                 }}
-                                onMouseEnter={(e) => e.currentTarget.style.background = '#cc0029'}
-                                onMouseLeave={(e) => e.currentTarget.style.background = '#ff0033'}
+                                onMouseEnter={(e) => e.currentTarget.style.background = '#e5e5e5'}
+                                onMouseLeave={(e) => e.currentTarget.style.background = '#ffffff'}
                             >
-                                📞 Call Us
+                                <Phone size={18} /> Call Us
                             </a>
                             <a
                                 href="https://wa.me/919988229441"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={{
-                                    padding: '1rem 2rem',
-                                    background: '#25D366',
-                                    color: '#fff',
+                                    padding: '0.9rem 2rem',
+                                    background: 'transparent',
+                                    color: '#ffffff',
+                                    border: '1.5px solid rgba(255,255,255,0.4)',
                                     textDecoration: 'none',
-                                    borderRadius: '8px',
+                                    borderRadius: '9999px',
                                     fontWeight: '700',
+                                    display: 'inline-flex',
+                                    alignItems: 'center',
+                                    gap: '8px',
                                     transition: 'all 0.3s ease'
                                 }}
-                                onMouseEnter={(e) => e.currentTarget.style.background = '#128C7E'}
-                                onMouseLeave={(e) => e.currentTarget.style.background = '#25D366'}
+                                onMouseEnter={(e) => {
+                                    e.currentTarget.style.background = '#ffffff';
+                                    e.currentTarget.style.color = '#000000';
+                                }}
+                                onMouseLeave={(e) => {
+                                    e.currentTarget.style.background = 'transparent';
+                                    e.currentTarget.style.color = '#ffffff';
+                                }}
                             >
-                                💬 WhatsApp Us
+                                <MessageSquare size={18} /> WhatsApp Us
                             </a>
                         </div>
                     </div>
@@ -425,7 +438,7 @@ const Contact = () => {
                         backdropFilter: 'blur(10px)',
                         padding: '1.5rem 2rem',
                         borderRadius: '12px',
-                        border: '2px solid #ff0033',
+                        border: '1.5px solid rgba(255, 255, 255, 0.35)',
                         maxWidth: '350px',
                         boxShadow: '0 10px 40px rgba(0,0,0,0.5)'
                     }}>
@@ -435,11 +448,14 @@ const Contact = () => {
                             fontWeight: '900',
                             marginBottom: '0.5rem'
                         }}>
-                            Atlas<span style={{ color: '#ff0033' }}>FIT</span>
+                            Atlas<span style={{ color: '#bdbdbd' }}>FIT</span>
                         </h3>
-                        <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6', margin: 0 }}>
-                            📍 3-4-98/4/204, New Narsina Nagar, Mallapur<br />
-                            Hyderabad, Telangana 500076
+                        <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6', margin: 0, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+                            <MapPin size={16} style={{ marginTop: '3px', flexShrink: 0 }} />
+                            <span>
+                                3-4-98/4/204, New Narsina Nagar, Mallapur<br />
+                                Hyderabad, Telangana 500076
+                            </span>
                         </p>
                         <a
                             href="https://maps.app.goo.gl/Hx3sMA2D937azJWPA"
@@ -449,16 +465,16 @@ const Contact = () => {
                                 display: 'inline-block',
                                 marginTop: '1rem',
                                 padding: '0.8rem 1.5rem',
-                                background: '#ff0033',
-                                color: '#fff',
+                                background: '#ffffff',
+                                color: '#000000',
                                 textDecoration: 'none',
-                                borderRadius: '6px',
+                                borderRadius: '9999px',
                                 fontSize: '0.9rem',
                                 fontWeight: '700',
                                 transition: 'all 0.3s ease'
                             }}
-                            onMouseEnter={(e) => e.currentTarget.style.background = '#cc0029'}
-                            onMouseLeave={(e) => e.currentTarget.style.background = '#ff0033'}
+                            onMouseEnter={(e) => e.currentTarget.style.background = '#e0e0e0'}
+                            onMouseLeave={(e) => e.currentTarget.style.background = '#ffffff'}
                         >
                             Get Directions →
                         </a>

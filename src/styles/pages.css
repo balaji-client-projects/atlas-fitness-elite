@@ -6,32 +6,24 @@
    PAGE HEADER
    ==================================== */
 .page-header {
-    padding: 12rem 0 6rem;
-    background: linear-gradient(135deg, var(--color-darker) 0%, var(--color-black) 100%);
+    padding: 9rem 0 4.5rem;
+    background: #000000;
     position: relative;
     overflow: hidden;
-    margin-top: 80px;
+    margin-top: 96px;
 }
 
 .page-header::before {
     content: '';
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background:
-        radial-gradient(circle at 20% 50%, rgba(255, 0, 51, 0.15) 0%, transparent 50%),
-        radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.15) 0%, transparent 50%);
+    inset: -2px;
+    background: rgba(0, 0, 0, 0.65);
 }
 
 .page-header-overlay {
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(180deg, transparent 0%, var(--color-black) 100%);
+    inset: -2px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.88) 80%, #000000 100%);
 }
 
 .page-header-content {
@@ -90,9 +82,9 @@
 .stat-item {
     text-align: center;
     padding: var(--spacing-md);
-    background: linear-gradient(135deg, rgba(255, 0, 51, 0.1), rgba(255, 215, 0, 0.1));
+    background: #0d0d0d;
     border-radius: var(--radius-md);
-    border: 1px solid rgba(255, 0, 51, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     flex: 1;
 }
 
@@ -100,7 +92,7 @@
     font-family: var(--font-primary);
     font-size: 2.5rem;
     font-weight: 900;
-    color: var(--color-red);
+    color: var(--color-white);
     margin-bottom: var(--spacing-xs);
 }
 
@@ -118,7 +110,8 @@
     border-radius: var(--radius-lg);
     overflow: hidden;
     position: relative;
-    box-shadow: 0 20px 60px rgba(255, 0, 51, 0.3);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .image-container::after {
@@ -128,7 +121,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, rgba(255, 0, 51, 0.2), rgba(255, 215, 0, 0.2));
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.2));
     pointer-events: none;
 }
 
@@ -141,7 +134,7 @@
 /* Mission Section */
 .mission-section {
     padding: var(--spacing-xl) 0;
-    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+    background: linear-gradient(180deg, #000000 0%, #0d0d0d 100%);
     position: relative;
 }
 
@@ -194,30 +187,30 @@
 
 .promise-card {
     padding: var(--spacing-md);
-    background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(17, 17, 17, 0.6));
+    background: #0d0d0d;
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 0, 51, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     position: relative;
     transition: all var(--transition-normal);
 }
 
 .promise-card:hover {
     transform: translateY(-5px);
-    border-color: var(--color-red);
-    box-shadow: 0 15px 40px rgba(255, 0, 51, 0.4);
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.08);
 }
 
 .promise-number {
     font-family: var(--font-primary);
     font-size: 4rem;
     font-weight: 900;
-    color: rgba(255, 0, 51, 0.2);
+    color: rgba(255, 255, 255, 0.12);
     line-height: 1;
     margin-bottom: var(--spacing-sm);
 }
 
 .promise-card:hover .promise-number {
-    color: rgba(255, 215, 0, 0.3);
+    color: rgba(255, 255, 255, 0.28);
 }
 
 .promise-title {
@@ -249,21 +242,29 @@
 .value-card {
     padding: var(--spacing-md);
     text-align: center;
-    background: linear-gradient(135deg, rgba(255, 0, 51, 0.05), rgba(255, 215, 0, 0.05));
+    background: #0d0d0d;
     border-radius: var(--radius-lg);
-    border: 2px solid transparent;
+    border: 1px solid rgba(255, 255, 255, 0.12);
     transition: all var(--transition-normal);
 }
 
 .value-card:hover {
-    border-color: var(--color-red);
-    transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(255, 0, 51, 0.3);
+    border-color: rgba(255, 255, 255, 0.45);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(255, 255, 255, 0.08);
 }
 
 .value-icon {
-    font-size: 4rem;
-    margin-bottom: var(--spacing-sm);
+    width: 64px;
+    height: 64px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-sm);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    color: var(--color-white);
 }
 
 .value-title {
@@ -302,23 +303,24 @@
 }
 
 .program-card {
-    background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(17, 17, 17, 0.7));
+    background: #0d0d0d;
     border-radius: var(--radius-lg);
     overflow: hidden;
-    border: 1px solid rgba(255, 0, 51, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     transition: all var(--transition-normal);
     margin-bottom: var(--spacing-lg);
 }
 
 .program-card:hover {
-    transform: translateY(-8px);
-    border-color: var(--color-red);
-    box-shadow: 0 20px 50px rgba(255, 0, 51, 0.4);
+    transform: translateY(-6px);
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 20px 50px rgba(255, 255, 255, 0.08);
 }
 
 .program-header {
     padding: var(--spacing-md);
-    background: linear-gradient(135deg, var(--color-red), var(--color-red-dark));
+    background: #141414;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     position: relative;
     overflow: hidden;
 }
@@ -330,7 +332,7 @@
     right: 0;
     width: 50%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.2));
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.04));
 }
 
 .program-icon {
@@ -374,7 +376,7 @@
 .program-features li {
     padding: 0.7rem 0;
     color: var(--color-gray-300);
-    border-bottom: 1px solid rgba(255, 0, 51, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     position: relative;
     padding-left: 2rem;
 }
@@ -383,7 +385,7 @@
     content: '→';
     position: absolute;
     left: 0;
-    color: var(--color-red);
+    color: var(--color-white);
     font-weight: 900;
     font-size: 1.2rem;
 }
@@ -426,22 +428,30 @@
 }
 
 .facility-item {
-    background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(17, 17, 17, 0.6));
+    background: #0d0d0d;
     padding: var(--spacing-md);
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 0, 51, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     transition: all var(--transition-normal);
 }
 
 .facility-item:hover {
-    transform: translateY(-8px);
-    border-color: var(--color-yellow);
-    box-shadow: 0 15px 40px rgba(255, 215, 0, 0.3);
+    transform: translateY(-6px);
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.08);
 }
 
 .facility-icon {
-    font-size: 3rem;
+    width: 56px;
+    height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     margin-bottom: var(--spacing-sm);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    color: var(--color-white);
 }
 
 .facility-name {
@@ -460,7 +470,7 @@
 /* Design Language Section */
 .design-section {
     padding: var(--spacing-xl) 0;
-    background: linear-gradient(135deg, var(--color-darker) 0%, var(--color-black) 50%, var(--color-red-dark) 100%);
+    background: linear-gradient(135deg, var(--color-darker) 0%, var(--color-black) 100%);
 }
 
 .design-content {
@@ -499,13 +509,13 @@
 }
 
 .color-box.red {
-    background: var(--color-red);
-    box-shadow: var(--shadow-glow-red);
+    background: #1a1a1a;
+    border: 2px solid var(--color-gray-500);
 }
 
 .color-box.yellow {
-    background: var(--color-yellow);
-    box-shadow: var(--shadow-glow-yellow);
+    background: var(--color-white);
+    border: 2px solid var(--color-gray-300);
 }
 
 .color-name {
@@ -547,19 +557,19 @@
 }
 
 .pricing-card {
-    background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(17, 17, 17, 0.7));
+    background: #0d0d0d;
     padding: var(--spacing-md);
     border-radius: var(--radius-lg);
-    border: 2px solid rgba(255, 0, 51, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     transition: all var(--transition-normal);
     position: relative;
     overflow: hidden;
 }
 
 .pricing-card.featured {
-    border-color: var(--color-yellow);
-    transform: scale(1.05);
-    box-shadow: 0 20px 60px rgba(255, 215, 0, 0.4);
+    border: 2px solid var(--color-white);
+    transform: scale(1.04);
+    box-shadow: 0 20px 60px rgba(255, 255, 255, 0.12);
     padding-top: 3.5rem;
 }
 
@@ -569,12 +579,12 @@
     top: 0;
     left: 0;
     width: 100%;
-    background: linear-gradient(90deg, var(--color-yellow), var(--color-yellow-dark));
+    background: var(--color-white);
     color: var(--color-black);
     text-align: center;
     padding: 0.5rem 0;
     font-weight: 900;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     letter-spacing: 2px;
     transform: none;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
@@ -582,16 +592,16 @@
 }
 
 .pricing-card:hover {
-    transform: translateY(-10px) scale(1.02);
-    border-color: var(--color-red);
-    box-shadow: 0 25px 60px rgba(255, 0, 51, 0.5);
+    transform: translateY(-8px) scale(1.01);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 25px 60px rgba(255, 255, 255, 0.1);
 }
 
 .pricing-header {
     text-align: center;
     margin-bottom: var(--spacing-md);
     padding-bottom: var(--spacing-md);
-    border-bottom: 2px solid rgba(255, 0, 51, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .pricing-duration {
@@ -606,7 +616,7 @@
     font-family: var(--font-primary);
     font-size: 2.5rem;
     font-weight: 900;
-    color: var(--color-red);
+    color: var(--color-white);
     margin-bottom: var(--spacing-xs);
 }
 
@@ -635,7 +645,7 @@
 
 .pricing-features li::before {
     content: '✓';
-    color: var(--color-yellow);
+    color: var(--color-white);
     font-weight: 900;
     font-size: 1.2rem;
 }
@@ -653,23 +663,31 @@
 }
 
 .addon-card {
-    background: linear-gradient(135deg, rgba(255, 0, 51, 0.1), rgba(255, 215, 0, 0.05));
+    background: #0d0d0d;
     padding: var(--spacing-md);
     border-radius: var(--radius-md);
-    border: 1px solid rgba(255, 0, 51, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     text-align: center;
     transition: all var(--transition-normal);
 }
 
 .addon-card:hover {
     transform: translateY(-5px);
-    border-color: var(--color-yellow);
-    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.08);
 }
 
 .addon-icon {
-    font-size: 2.5rem;
-    margin-bottom: var(--spacing-sm);
+    width: 56px;
+    height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-sm);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    color: var(--color-white);
 }
 
 .addon-name {
@@ -717,14 +735,14 @@
     gap: var(--spacing-sm);
     margin-bottom: var(--spacing-md);
     padding: var(--spacing-sm);
-    background: linear-gradient(135deg, rgba(255, 0, 51, 0.05), rgba(255, 215, 0, 0.05));
+    background: #0d0d0d;
     border-radius: var(--radius-md);
-    border-left: 3px solid var(--color-red);
+    border-left: 3px solid var(--color-white);
 }
 
 .info-icon {
     font-size: 1.5rem;
-    color: var(--color-red);
+    color: var(--color-white);
     min-width: 30px;
 }
 
@@ -739,10 +757,10 @@
 }
 
 .contact-form {
-    background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(17, 17, 17, 0.7));
+    background: #0d0d0d;
     padding: var(--spacing-md);
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 0, 51, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .form-group {
@@ -761,8 +779,8 @@
 .form-group select {
     width: 100%;
     padding: 1rem;
-    background: rgba(10, 10, 10, 0.6);
-    border: 2px solid rgba(255, 0, 51, 0.2);
+    background: #000000;
+    border: 1.5px solid rgba(255, 255, 255, 0.18);
     border-radius: var(--radius-md);
     color: var(--color-white);
     font-family: var(--font-secondary);
@@ -774,8 +792,8 @@
 .form-group textarea:focus,
 .form-group select:focus {
     outline: none;
-    border-color: var(--color-red);
-    box-shadow: 0 0 20px rgba(255, 0, 51, 0.3);
+    border-color: var(--color-white);
+    box-shadow: 0 0 16px rgba(255, 255, 255, 0.12);
 }
 
 .form-group textarea {
@@ -785,24 +803,24 @@
 
 .submit-btn {
     width: 100%;
-    padding: 1.2rem;
-    background: linear-gradient(135deg, var(--color-red), var(--color-red-dark));
-    color: var(--color-white);
+    padding: 1.1rem;
+    background: var(--color-white);
+    color: var(--color-black);
     border: none;
-    border-radius: var(--radius-md);
+    border-radius: 9999px;
     font-family: var(--font-primary);
     font-weight: 700;
-    font-size: 1.1rem;
+    font-size: 1.05rem;
     cursor: pointer;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    text-transform: none;
+    letter-spacing: 0.5px;
     transition: all var(--transition-normal);
 }
 
 .submit-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 15px 40px rgba(255, 0, 51, 0.6);
-    background: linear-gradient(135deg, var(--color-red-light), var(--color-red));
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(255, 255, 255, 0.2);
+    background: var(--color-gray-200);
 }
 
 /* ====================================
@@ -932,8 +950,23 @@
 
 /* About page hero with background image */
 .page-header {
-    background-image: url('/about-hero.png');
+    background-image: url('/New images/IMG_2623.JPG.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+/* FAQ 2-column grid */
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
 }

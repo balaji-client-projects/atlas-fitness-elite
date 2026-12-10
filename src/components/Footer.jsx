@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 
 const Footer = () => {
     return (
@@ -88,21 +89,31 @@ const Footer = () => {
                     <div className="footer-section">
                         <h4 className="footer-heading">Contact Info</h4>
                         <ul className="footer-links">
-                            <li>
-                                📍 3-4-98/4/204, New Narsina Nagar, Mallapur
-                                <br />
-                                &nbsp;&nbsp;&nbsp;&nbsp;Hyderabad, Telangana 500076
+                            <li style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+                                <MapPin size={16} style={{ marginTop: '4px', flexShrink: 0, color: '#bdbdbd' }} />
+                                <span>
+                                    3-4-98/4/204, New Narsina Nagar, Mallapur<br />
+                                    Hyderabad, Telangana 500076
+                                </span>
                             </li>
-                            <li>
-                                📞 +91 99882 29441
-                                <br />
-                                &nbsp;&nbsp;&nbsp;&nbsp;+91 83175 29757
+                            <li style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+                                <Phone size={16} style={{ marginTop: '4px', flexShrink: 0, color: '#bdbdbd' }} />
+                                <span>
+                                    +91 99882 29441<br />
+                                    +91 83175 29757
+                                </span>
                             </li>
-                            <li>✉️ atlasfitnesselite@gmail.com</li>
-                            <li>
-                                ⏰ Mon-Fri: 5:00 AM - 11:00 PM <br />
-                                &nbsp;&nbsp;&nbsp;&nbsp;Sat: 5:00 AM - 11:00 PM <br />
-                                &nbsp;&nbsp;&nbsp;&nbsp;Sun: 5:00 AM - 6:00 PM
+                            <li style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                                <Mail size={16} style={{ flexShrink: 0, color: '#bdbdbd' }} />
+                                <span>atlasfitnesselite@gmail.com</span>
+                            </li>
+                            <li style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+                                <Clock size={16} style={{ marginTop: '4px', flexShrink: 0, color: '#bdbdbd' }} />
+                                <span>
+                                    Mon-Fri: 5:00 AM - 11:00 PM<br />
+                                    Sat: 5:00 AM - 11:00 PM<br />
+                                    Sun: 5:00 AM - 6:00 PM
+                                </span>
                             </li>
                         </ul>
                     </div>

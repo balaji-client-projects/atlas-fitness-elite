@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Award, Dumbbell, Users, CheckCircle2, MapPin, Star, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -69,6 +70,7 @@ const Home = () => {
                 <div className="hero-overlay"></div>
                 <div className="container hero-content">
                     <div className="hero-text">
+                        <p className="hero-eyebrow">Mallapur&apos;s Premier Fitness Club</p>
                         <h1 className="hero-title">
                             <span className="title-line">TRANSFORM YOUR</span>
                             <span className="title-line title-accent">BODY & MIND</span>
@@ -100,12 +102,12 @@ const Home = () => {
             {/* News Ticker Section */}
             {new Date() < new Date('2026-03-15') && (
                 <div style={{
-                    background: '#ff0033',
+                    background: '#111111',
                     color: '#fff',
                     padding: '1rem 0',
                     overflow: 'hidden',
-                    borderTop: '1px solid rgba(255,255,255,0.1)',
-                    borderBottom: '1px solid rgba(255,255,255,0.1)',
+                    borderTop: '1px solid rgba(255,255,255,0.15)',
+                    borderBottom: '1px solid rgba(255,255,255,0.15)',
                     position: 'relative',
                     zIndex: 20,
                     display: 'flex'
@@ -127,14 +129,14 @@ const Home = () => {
                                 {/* Repeat content multiple times within each set to ensure it fills wide screens */}
                                 {[1, 2].map((item) => (
                                     <div key={item} style={{ display: 'flex', alignItems: 'center' }}>
-                                        <span style={{ fontSize: '1.2rem', fontWeight: '800', letterSpacing: '2px', margin: '0 50px', whiteSpace: 'nowrap' }}>
-                                            🚨 OPENING SOON: MARCH 2026 ⚡ PRE-REGISTER NOW FOR EXCLUSIVE FOUNDER RATES
+                                        <span style={{ fontSize: '1.2rem', fontWeight: '800', letterSpacing: '2px', margin: '0 50px', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                                            <Zap size={16} /> OPENING SOON: MARCH 2026 — PRE-REGISTER NOW FOR EXCLUSIVE FOUNDER RATES
                                         </span>
-                                        <span style={{ fontSize: '1.2rem', fontWeight: '800', letterSpacing: '2px', margin: '0 50px', whiteSpace: 'nowrap' }}>
-                                            🚨 OPENING SOON: MARCH 2026 ⚡ JOIN THE REVOLUTION AT ATLAS FITNESS ELITE
+                                        <span style={{ fontSize: '1.2rem', fontWeight: '800', letterSpacing: '2px', margin: '0 50px', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                                            <Zap size={16} /> OPENING SOON: MARCH 2026 — JOIN THE REVOLUTION AT ATLAS FITNESS ELITE
                                         </span>
-                                        <span style={{ fontSize: '1.2rem', fontWeight: '800', letterSpacing: '2px', margin: '0 50px', whiteSpace: 'nowrap' }}>
-                                            🚨 OPENING SOON ⚡ PRE-REGISTER NOW
+                                        <span style={{ fontSize: '1.2rem', fontWeight: '800', letterSpacing: '2px', margin: '0 50px', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                                            <Zap size={16} /> OPENING SOON — PRE-REGISTER NOW
                                         </span>
                                     </div>
                                 ))}
@@ -147,34 +149,34 @@ const Home = () => {
             {/* Motivation Section */}
             <section className="motivation-section">
                 <div className="container">
-                    <div className="section-header">
+                    <div className="section-header reveal">
                         <h2 className="section-title">Why Choose Atlas Fitness Elite?</h2>
                         <p className="section-subtitle">World-Class Training Meets Unmatched Support</p>
                     </div>
                     <div className="motivation-grid">
-                        <div className="motivation-card">
-                            <div className="motivation-icon">💪</div>
+                        <div className="motivation-card reveal reveal-delay-1">
+                            <div className="motivation-icon"><Award size={28} strokeWidth={1.75} /></div>
                             <h3 className="motivation-title">Elite Coaching</h3>
                             <p className="motivation-text">
                                 Work with trainers who truly care about your progress. We don't just hand you a plan; we teach you proper form and keep you on track to reach your goals.
                             </p>
                         </div>
-                        <div className="motivation-card">
-                            <div className="motivation-icon">🏋️</div>
+                        <div className="motivation-card reveal reveal-delay-2">
+                            <div className="motivation-icon"><Dumbbell size={28} strokeWidth={1.75} /></div>
                             <h3 className="motivation-title">Premium Equipment</h3>
                             <p className="motivation-text">
                                 We've stocked the floor with everything you need heavy lifting rigs, smooth cardio machines, and plenty of space. No broken gear, no waiting around.
                             </p>
                         </div>
-                        <div className="motivation-card">
-                            <div className="motivation-icon">👥</div>
+                        <div className="motivation-card reveal reveal-delay-3">
+                            <div className="motivation-icon"><Users size={28} strokeWidth={1.75} /></div>
                             <h3 className="motivation-title">Community Spirit</h3>
                             <p className="motivation-text">
                                 We're more than just a gym we're a team. You'll find a friendly, competitive vibe here where everyone is working hard and cheering each other on.
                             </p>
                         </div>
-                        <div className="motivation-card">
-                            <div className="motivation-icon">✅</div>
+                        <div className="motivation-card reveal reveal-delay-4">
+                            <div className="motivation-icon"><CheckCircle2 size={28} strokeWidth={1.75} /></div>
                             <h3 className="motivation-title">Proven Results</h3>
                             <p className="motivation-text">
                                 Forget the temporary fixes. We focus on consistent training and sustainable habits to help you build a stronger, healthier body that lasts.
@@ -187,7 +189,7 @@ const Home = () => {
             {/* Image Gallery/Slider Section */}
             <section className="gallery-section">
                 <div className="container">
-                    <div className="section-header">
+                    <div className="section-header reveal">
                         <h2 className="section-title">Experience Our Facility</h2>
                         <p className="section-subtitle">Where world-class design meets performance excellence</p>
                     </div>
@@ -198,25 +200,25 @@ const Home = () => {
                         {[...Array(3)].map((_, setIndex) => (
                             <div key={setIndex} style={{ display: 'contents' }}>
                                 <div className="slider-item">
-                                    <img src="/gym1.jpg" alt="Rowing Machine Training" loading="lazy" />
+                                    <img src="/New images/IMG_2623.JPG.jpeg" alt="Atlas Fitness Main Floor" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/gym2.jpg" alt="Leg Press Equipment" loading="lazy" />
+                                    <img src="/New images/IMG_2627.JPG.jpeg" alt="Cardio & Treadmill Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800" alt="Strength Training Zone" loading="lazy" />
+                                    <img src="/New images/IMG_2632.JPG.jpeg" alt="Cable & Lat Pulldown Area" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800" alt="HIIT Training Class" loading="lazy" />
+                                    <img src="/New images/IMG_9954.JPG.jpeg" alt="Power Rack & Squat Station" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?w=800" alt="Cardio Zone" loading="lazy" />
+                                    <img src="/New images/IMG_2633.JPG.jpeg" alt="Plate-Loaded Strength Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800" alt="Yoga Studio" loading="lazy" />
+                                    <img src="/New images/IMG_2635.JPG.jpeg" alt="Boxing & Conditioning Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800" alt="Personal Training" loading="lazy" />
+                                    <img src="/New images/IMG_2636.JPG.jpeg" alt="Free Weights & Dumbbell Rack" loading="lazy" />
                                 </div>
                             </div>
                         ))}
@@ -228,15 +230,15 @@ const Home = () => {
             <section className="highlights-section">
                 <div className="container">
                     <div className="highlights-grid">
-                        <div className="highlight-item">
+                        <div className="highlight-item reveal reveal-delay-1">
                             <div className="highlight-number">4000+</div>
                             <div className="highlight-label">Sq. Ft. Space</div>
                         </div>
-                        <div className="highlight-item">
+                        <div className="highlight-item reveal reveal-delay-2">
                             <div className="highlight-number">50+</div>
                             <div className="highlight-label">Weekly Classes</div>
                         </div>
-                        <div className="highlight-item">
+                        <div className="highlight-item reveal reveal-delay-3">
                             <div className="highlight-number">15+</div>
                             <div className="highlight-label">Expert Trainers</div>
                         </div>
@@ -247,21 +249,23 @@ const Home = () => {
             {/* Instagram Members Showcase */}
             <style>{`
                 .instagram-gallery-item {
-                    border: 3px solid transparent;
-                    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-                    transition: all 0.4s ease;
+                    border: 1px solid rgba(255,255,255,0.12);
+                    box-shadow: none;
+                    transition: all 0.35s ease;
                 }
                 .instagram-gallery-item:hover {
-                    box-shadow: 0 10px 40px rgba(255,0,51,0.6);
-                    border-color: #ff0033;
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+                    border-color: rgba(255,255,255,0.45);
                 }
             `}</style>
-            <section className="instagram-section" style={{ padding: '4rem 0', background: '#f5f5f5' }}>
+            <section className="instagram-section" style={{ padding: '5rem 0', background: '#050505', borderTop: '1px solid rgba(255,255,255,0.08)', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
                 <div className="container">
                     <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-                        <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700', letterSpacing: '2px', marginBottom: '0.5rem' }}>⭐⭐⭐⭐⭐</p>
-                        <p style={{ color: '#666', fontSize: '0.95rem', fontWeight: '600', marginBottom: '0.5rem' }}>ATLAS FITNESS ELITE</p>
-                        <h2 style={{ fontSize: '2.5rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '1.5rem', textTransform: 'uppercase' }}>
+                        <div style={{ display: 'inline-flex', gap: '4px', color: '#ffffff', marginBottom: '0.75rem' }}>
+                            {[...Array(5)].map((_, i) => <Star key={i} size={15} fill="#ffffff" strokeWidth={1.5} />)}
+                        </div>
+                        <p style={{ color: '#888888', fontSize: '0.8rem', fontWeight: '600', letterSpacing: '3px', marginBottom: '0.5rem' }}>ATLAS FITNESS ELITE</p>
+                        <h2 style={{ fontSize: '2.5rem', fontWeight: '800', color: '#ffffff', marginBottom: '1.5rem', textTransform: 'uppercase', letterSpacing: '-0.5px' }}>
                             Authentic, Athletic<br />Members
                         </h2>
                         <a
@@ -272,22 +276,24 @@ const Home = () => {
                                 display: 'inline-flex',
                                 alignItems: 'center',
                                 gap: '10px',
-                                padding: '12px 30px',
-                                border: '2px solid #0a0a0a',
-                                borderRadius: '8px',
-                                color: '#0a0a0a',
+                                padding: '12px 28px',
+                                border: '1.5px solid rgba(255,255,255,0.35)',
+                                borderRadius: '9999px',
+                                color: '#ffffff',
                                 fontWeight: '600',
-                                fontSize: '0.95rem',
+                                fontSize: '0.9rem',
                                 textDecoration: 'none',
                                 transition: 'all 0.3s ease'
                             }}
                             onMouseOver={(e) => {
-                                e.currentTarget.style.background = '#0a0a0a';
-                                e.currentTarget.style.color = '#fff';
+                                e.currentTarget.style.background = '#ffffff';
+                                e.currentTarget.style.color = '#000000';
+                                e.currentTarget.style.borderColor = '#ffffff';
                             }}
                             onMouseOut={(e) => {
                                 e.currentTarget.style.background = 'transparent';
-                                e.currentTarget.style.color = '#0a0a0a';
+                                e.currentTarget.style.color = '#ffffff';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.35)';
                             }}
                         >
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -317,8 +323,8 @@ const Home = () => {
                                 const img = e.currentTarget.querySelector('img');
                                 img.style.transform = 'scale(1.1)';
                                 img.style.filter = 'brightness(0.8)';
-                                e.currentTarget.style.boxShadow = '0 10px 40px rgba(255,0,51,0.6)';
-                                e.currentTarget.style.borderColor = '#ff0033';
+                                e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.35)';
+                                e.currentTarget.style.borderColor = '#0a0a0a';
                             }}
                             onMouseLeave={(e) => {
                                 const img = e.currentTarget.querySelector('img');
@@ -328,7 +334,7 @@ const Home = () => {
                                 e.currentTarget.style.borderColor = 'transparent';
                             }}
                         >
-                            <img src="/gym1.jpg" alt="Member training" style={{
+                            <img src="/New images/IMG_9954.JPG.jpeg" alt="Power Rack Training" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -355,7 +361,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/gym2.jpg" alt="Member workout" style={{
+                            <img src="/New images/IMG_2623.JPG.jpeg" alt="Gym Floor" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -382,7 +388,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=500" alt="HIIT class" style={{
+                            <img src="/New images/IMG_2624.JPG.jpeg" alt="Cardio Treadmills" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -409,7 +415,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500" alt="Strength training" style={{
+                            <img src="/New images/IMG_2629.JPG.jpeg" alt="Strength Machines" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -436,7 +442,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500" alt="Yoga class" style={{
+                            <img src="/New images/IMG_2632.JPG.jpeg" alt="Cable & Pulldown Zone" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -463,7 +469,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=500" alt="Personal training" style={{
+                            <img src="/New images/IMG_2633.JPG.jpeg" alt="Atlas Fitness Equipment" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -490,7 +496,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?w=500" alt="Cardio zone" style={{
+                            <img src="/New images/IMG_2634.JPG.jpeg" alt="Plate-Loaded Zone" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -517,7 +523,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500" alt="Group training" style={{
+                            <img src="/New images/IMG_2635.JPG.jpeg" alt="Boxing & Conditioning" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -529,7 +535,7 @@ const Home = () => {
             </section>
 
             {/* Success Stories / Transformations */}
-            <section style={{ padding: '5rem 0', background: '#fff' }}>
+            <section style={{ padding: '5rem 0', background: '#000000' }}>
                 <style>{`
                     @media (max-width: 768px) {
                         .success-stories-grid {
@@ -553,13 +559,13 @@ const Home = () => {
                 `}</style>
                 <div className="container">
                     <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-                        <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700', letterSpacing: '2px', marginBottom: '0.5rem' }}>
+                        <p style={{ color: '#888888', fontSize: '0.8rem', fontWeight: '600', letterSpacing: '3px', marginBottom: '0.5rem' }}>
                             REAL RESULTS
                         </p>
-                        <h2 style={{ fontSize: '3rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '1rem' }}>
+                        <h2 style={{ fontSize: '2.8rem', fontWeight: '800', color: '#ffffff', marginBottom: '1rem', letterSpacing: '-0.5px' }}>
                             Success Stories
                         </h2>
-                        <p style={{ fontSize: '1.2rem', color: '#666', maxWidth: '700px', margin: '0 auto' }}>
+                        <p style={{ fontSize: '1.1rem', color: '#9e9e9e', maxWidth: '700px', margin: '0 auto' }}>
                             See the incredible transformations our members have achieved with dedication and our expert guidance
                         </p>
                     </div>
@@ -568,23 +574,23 @@ const Home = () => {
                         {/* Transformation Story 1 */}
 
                         <div className="success-story-card" style={{
-                            background: 'linear-gradient(135deg, #f5f5f5, #fff)',
-                            borderRadius: '20px',
+                            background: '#0b0b0b',
+                            borderRadius: '12px',
                             overflow: 'hidden',
-                            boxShadow: '0 10px 40px rgba(0,0,0,0.1)',
-                            border: '3px solid transparent',
-                            transition: 'all 0.4s ease'
+                            boxShadow: 'none',
+                            border: '1px solid rgba(255,255,255,0.12)',
+                            transition: 'all 0.35s ease'
                         }}
                             onMouseEnter={(e) => {
-                                e.currentTarget.style.transform = 'translateY(-10px)';
-                                e.currentTarget.style.boxShadow = '0 15px 50px rgba(255,0,51,0.6)';
-                                e.currentTarget.style.borderColor = '#ff0033';
+                                e.currentTarget.style.transform = 'translateY(-4px)';
+                                e.currentTarget.style.boxShadow = '0 15px 40px rgba(0,0,0,0.5)';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.4)';
                                 setAkhilHover(true);
                             }}
                             onMouseLeave={(e) => {
                                 e.currentTarget.style.transform = 'translateY(0)';
-                                e.currentTarget.style.boxShadow = '0 10px 40px rgba(0,0,0,0.1)';
-                                e.currentTarget.style.borderColor = 'transparent';
+                                e.currentTarget.style.boxShadow = 'none';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.12)';
                                 setAkhilHover(false);
                             }}
                         >
@@ -629,14 +635,14 @@ const Home = () => {
                             </div>
                             <div className="success-story-card-details" style={{
                                 padding: '2rem',
-                                background: '#fff'
+                                background: '#0b0b0b'
                             }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: (akhilHover || manojHover || rohanHover) ? '1rem' : '0', transition: 'margin 0.4s ease' }}>
                                     <div>
-                                        <h3 className="success-story-title" style={{ fontSize: '1.5rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '0.25rem' }}>
+                                        <h3 className="success-story-title" style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff', marginBottom: '0.25rem' }}>
                                             Akhil
                                         </h3>
-                                        <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700' }}>
+                                        <p style={{ color: '#9e9e9e', fontSize: '0.9rem', fontWeight: '600' }}>
                                             60kg to 70kg Transformation
                                         </p>
                                     </div>
@@ -647,20 +653,20 @@ const Home = () => {
                                     overflow: 'hidden',
                                     transition: 'max-height 0.4s ease-out, opacity 0.4s ease-in'
                                 }}>
-                                    <p style={{ color: '#666', lineHeight: '1.8', marginBottom: '1rem' }}>
+                                    <p style={{ color: '#b0b0b0', lineHeight: '1.8', marginBottom: '1rem' }}>
                                         "Gained 10kg of pure muscle mass, transforming from 60kg to 70kg! The key was a great diet plan and consistent training that completely reshaped my physique."
                                     </p>
-                                    <div className="success-story-stats" style={{ display: 'flex', gap: '2rem', paddingTop: '1rem', borderTop: '1px solid #eee' }}>
+                                    <div className="success-story-stats" style={{ display: 'flex', gap: '2rem', paddingTop: '1rem', borderTop: '1px solid rgba(255,255,255,0.1)' }}>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>10kg</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>10kg</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Gained</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>Pure</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>Pure</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Muscle Mass</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>100%</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>100%</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Diet Focus</div>
                                         </div>
                                     </div>
@@ -670,23 +676,23 @@ const Home = () => {
 
                         {/* Transformation Story 2 - Manoj */}
                         <div style={{
-                            background: 'linear-gradient(135deg, #f5f5f5, #fff)',
-                            borderRadius: '20px',
+                            background: '#0b0b0b',
+                            borderRadius: '12px',
                             overflow: 'hidden',
-                            boxShadow: '0 10px 40px rgba(0,0,0,0.1)',
-                            border: '3px solid transparent',
-                            transition: 'all 0.4s ease'
+                            boxShadow: 'none',
+                            border: '1px solid rgba(255,255,255,0.12)',
+                            transition: 'all 0.35s ease'
                         }}
                             onMouseEnter={(e) => {
-                                e.currentTarget.style.transform = 'translateY(-10px)';
-                                e.currentTarget.style.boxShadow = '0 15px 50px rgba(255,0,51,0.6)';
-                                e.currentTarget.style.borderColor = '#ff0033';
+                                e.currentTarget.style.transform = 'translateY(-4px)';
+                                e.currentTarget.style.boxShadow = '0 15px 40px rgba(0,0,0,0.5)';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.4)';
                                 setManojHover(true);
                             }}
                             onMouseLeave={(e) => {
                                 e.currentTarget.style.transform = 'translateY(0)';
-                                e.currentTarget.style.boxShadow = '0 10px 40px rgba(0,0,0,0.1)';
-                                e.currentTarget.style.borderColor = 'transparent';
+                                e.currentTarget.style.boxShadow = 'none';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.12)';
                                 setManojHover(false);
                             }}
                         >
@@ -728,13 +734,13 @@ const Home = () => {
                                     {/* Overlay text removed */}
                                 </div>
                             </div>
-                            <div style={{ padding: '2rem', background: '#fff' }}>
+                            <div style={{ padding: '2rem', background: '#0b0b0b' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: (akhilHover || manojHover || rohanHover) ? '1rem' : '0', transition: 'margin 0.4s ease' }}>
                                     <div>
                                         <h3 style={{ fontSize: '1.5rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '0.25rem' }}>
                                             Manoj
                                         </h3>
-                                        <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700' }}>
+                                        <p style={{ color: '#9e9e9e', fontSize: '0.9rem', fontWeight: '600' }}>
                                             Diamond Physique Transformation
                                         </p>
                                     </div>
@@ -745,20 +751,20 @@ const Home = () => {
                                     overflow: 'hidden',
                                     transition: 'max-height 0.4s ease-out, opacity 0.4s ease-in'
                                 }}>
-                                    <p style={{ color: '#666', lineHeight: '1.8', marginBottom: '1rem' }}>
+                                    <p style={{ color: '#b0b0b0', lineHeight: '1.8', marginBottom: '1rem' }}>
                                         "Turned my body into a diamond-like structure through pure dedication and hard work. It's been a very successful story of resilience and pushing limits every single day."
                                     </p>
                                     <div style={{ display: 'flex', gap: '2rem', paddingTop: '1rem', borderTop: '1px solid #eee' }}>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>100%</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>100%</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Dedication</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>Elite</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>Elite</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Physique</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>Hard</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>Hard</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Work</div>
                                         </div>
                                     </div>
@@ -768,23 +774,23 @@ const Home = () => {
 
                         {/* Transformation Story 3 - Rohan */}
                         <div style={{
-                            background: 'linear-gradient(135deg, #f5f5f5, #fff)',
-                            borderRadius: '20px',
+                            background: '#0b0b0b',
+                            borderRadius: '12px',
                             overflow: 'hidden',
-                            boxShadow: '0 10px 40px rgba(0,0,0,0.1)',
-                            border: '3px solid transparent',
-                            transition: 'all 0.4s ease'
+                            boxShadow: 'none',
+                            border: '1px solid rgba(255,255,255,0.12)',
+                            transition: 'all 0.35s ease'
                         }}
                             onMouseEnter={(e) => {
-                                e.currentTarget.style.transform = 'translateY(-10px)';
-                                e.currentTarget.style.boxShadow = '0 15px 50px rgba(255,0,51,0.6)';
-                                e.currentTarget.style.borderColor = '#ff0033';
+                                e.currentTarget.style.transform = 'translateY(-4px)';
+                                e.currentTarget.style.boxShadow = '0 15px 40px rgba(0,0,0,0.5)';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.4)';
                                 setRohanHover(true);
                             }}
                             onMouseLeave={(e) => {
                                 e.currentTarget.style.transform = 'translateY(0)';
-                                e.currentTarget.style.boxShadow = '0 10px 40px rgba(0,0,0,0.1)';
-                                e.currentTarget.style.borderColor = 'transparent';
+                                e.currentTarget.style.boxShadow = 'none';
+                                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.12)';
                                 setRohanHover(false);
                             }}
                         >
@@ -827,13 +833,13 @@ const Home = () => {
                                     {/* Overlay text removed */}
                                 </div>
                             </div>
-                            <div style={{ padding: '2rem', background: '#fff' }}>
+                            <div style={{ padding: '2rem', background: '#0b0b0b' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: (akhilHover || manojHover || rohanHover) ? '1rem' : '0', transition: 'margin 0.4s ease' }}>
                                     <div>
                                         <h3 style={{ fontSize: '1.5rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '0.25rem' }}>
                                             Rohan
                                         </h3>
-                                        <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700' }}>
+                                        <p style={{ color: '#9e9e9e', fontSize: '0.9rem', fontWeight: '600' }}>
                                             Years of Consistent Focus
                                         </p>
                                     </div>
@@ -844,20 +850,20 @@ const Home = () => {
                                     overflow: 'hidden',
                                     transition: 'max-height 0.4s ease-out, opacity 0.4s ease-in'
                                 }}>
-                                    <p style={{ color: '#666', lineHeight: '1.8', marginBottom: '1rem' }}>
+                                    <p style={{ color: '#b0b0b0', lineHeight: '1.8', marginBottom: '1rem' }}>
                                         "Transformed my body through endless years of training. It was all about being consistent, focused, and completely dedicated to this lifestyle."
                                     </p>
                                     <div style={{ display: 'flex', gap: '2rem', paddingTop: '1rem', borderTop: '1px solid #eee' }}>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>Focus</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>Focus</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Mindset</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>Elite</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>Elite</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Dedication</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ff0033' }}>100%</div>
+                                            <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#ffffff' }}>100%</div>
                                             <div style={{ fontSize: '0.85rem', color: '#999' }}>Consistent</div>
                                         </div>
                                     </div>
@@ -867,28 +873,28 @@ const Home = () => {
                     </div>
 
                     <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-                        <p style={{ fontSize: '1.3rem', color: '#0a0a0a', fontWeight: '700', marginBottom: '1rem' }}>
+                        <p style={{ fontSize: '1.25rem', color: '#ffffff', fontWeight: '700', marginBottom: '1.25rem' }}>
                             Ready to Write Your Success Story?
                         </p>
                         <Link to="/contact" style={{
                             display: 'inline-block',
-                            padding: '1.2rem 3rem',
-                            background: 'linear-gradient(135deg, #ff0033, #cc0029)',
-                            color: '#fff',
+                            padding: '1rem 2.75rem',
+                            background: '#ffffff',
+                            color: '#000000',
                             textDecoration: 'none',
-                            borderRadius: '50px',
-                            fontSize: '1.1rem',
+                            borderRadius: '9999px',
+                            fontSize: '1rem',
                             fontWeight: '700',
-                            boxShadow: '0 10px 30px rgba(255, 0, 51, 0.3)',
+                            boxShadow: '0 4px 20px rgba(255, 255, 255, 0.12)',
                             transition: 'all 0.3s ease'
                         }}
                             onMouseEnter={(e) => {
-                                e.currentTarget.style.transform = 'translateY(-3px)';
-                                e.currentTarget.style.boxShadow = '0 15px 40px rgba(255, 0, 51, 0.4)';
+                                e.currentTarget.style.transform = 'translateY(-2px)';
+                                e.currentTarget.style.background = '#e5e5e5';
                             }}
                             onMouseLeave={(e) => {
                                 e.currentTarget.style.transform = 'translateY(0)';
-                                e.currentTarget.style.boxShadow = '0 10px 30px rgba(255, 0, 51, 0.3)';
+                                e.currentTarget.style.background = '#ffffff';
                             }}
                         >
                             Start Your Transformation Today
@@ -900,7 +906,7 @@ const Home = () => {
             {/* CTA Section */}
             <section className="cta-section">
                 <div className="container">
-                    <div className="cta-content">
+                    <div className="cta-content reveal">
                         <h2 className="cta-title">Ready to Transform Your Life?</h2>
                         <p className="cta-text">
                             Join the Atlas Fitness Elite community today. Get started with a free trial and
@@ -948,7 +954,7 @@ const Home = () => {
                         backdropFilter: 'blur(10px)',
                         padding: '1.5rem 2rem',
                         borderRadius: '12px',
-                        border: '2px solid #ff0033',
+                        border: '1.5px solid rgba(255, 255, 255, 0.35)',
                         maxWidth: '350px',
                         boxShadow: '0 10px 40px rgba(0,0,0,0.5)'
                     }}>
@@ -958,11 +964,14 @@ const Home = () => {
                             fontWeight: '900',
                             marginBottom: '0.5rem'
                         }}>
-                            Atlas<span style={{ color: '#ff0033' }}>FIT</span>
+                            Atlas<span style={{ color: '#bdbdbd' }}>FIT</span>
                         </h3>
-                        <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6', margin: 0 }}>
-                            📍 3-4-98/4/204, New Narsina Nagar, Mallapur<br />
-                            Hyderabad, Telangana 500076
+                        <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6', margin: 0, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+                            <MapPin size={16} style={{ marginTop: '3px', flexShrink: 0 }} />
+                            <span>
+                                3-4-98/4/204, New Narsina Nagar, Mallapur<br />
+                                Hyderabad, Telangana 500076
+                            </span>
                         </p>
                         <a
                             href="https://maps.app.goo.gl/Hx3sMA2D937azJWPA"
@@ -972,16 +981,16 @@ const Home = () => {
                                 display: 'inline-block',
                                 marginTop: '1rem',
                                 padding: '0.8rem 1.5rem',
-                                background: '#ff0033',
-                                color: '#fff',
+                                background: '#ffffff',
+                                color: '#000000',
                                 textDecoration: 'none',
-                                borderRadius: '6px',
+                                borderRadius: '9999px',
                                 fontSize: '0.9rem',
                                 fontWeight: '700',
                                 transition: 'all 0.3s ease'
                             }}
-                            onMouseEnter={(e) => e.currentTarget.style.background = '#cc0029'}
-                            onMouseLeave={(e) => e.currentTarget.style.background = '#ff0033'}
+                            onMouseEnter={(e) => e.currentTarget.style.background = '#e0e0e0'}
+                            onMouseLeave={(e) => e.currentTarget.style.background = '#ffffff'}
                         >
                             Get Directions →
                         </a>

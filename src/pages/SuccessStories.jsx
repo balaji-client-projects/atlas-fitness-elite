@@ -95,7 +95,7 @@ const SuccessStories = () => {
                         marginBottom: '1rem',
                         textTransform: 'uppercase'
                     }}>
-                        Real People, <span style={{ color: '#ff0033' }}>Real Results</span>
+                        Real People, <span style={{ color: '#ffffff' }}>Real Results</span>
                     </h1>
                     <p style={{
                         maxWidth: '700px',
@@ -110,7 +110,7 @@ const SuccessStories = () => {
             </section>
 
             {/* Stories Grid */}
-            <section style={{ padding: '5rem 0', background: '#f5f5f5' }}>
+            <section style={{ padding: '5rem 0', background: '#000000' }}>
                 <div className="container">
                     <div style={{
                         display: 'grid',
@@ -119,22 +119,22 @@ const SuccessStories = () => {
                     }}>
                         {stories.map((story, index) => (
                             <div key={index} className="success-story-card" style={{
-                                background: '#fff',
+                                background: '#0d0d0d',
                                 borderRadius: '20px',
                                 overflow: 'hidden',
-                                boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
+                                boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
                                 transition: 'all 0.3s ease',
-                                border: '1px solid #eee'
+                                border: '1px solid rgba(255,255,255,0.14)'
                             }}
                                 onMouseEnter={(e) => {
                                     e.currentTarget.style.transform = 'translateY(-10px)';
-                                    e.currentTarget.style.boxShadow = '0 20px 40px rgba(255,0,51,0.2)';
-                                    e.currentTarget.style.borderColor = '#ff0033';
+                                    e.currentTarget.style.boxShadow = '0 20px 40px rgba(255,255,255,0.08)';
+                                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.45)';
                                 }}
                                 onMouseLeave={(e) => {
                                     e.currentTarget.style.transform = 'translateY(0)';
-                                    e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-                                    e.currentTarget.style.borderColor = '#eee';
+                                    e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.4)';
+                                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.14)';
                                 }}
                             >
                                 <div style={{ position: 'relative', height: '300px', overflow: 'hidden' }}>
@@ -163,20 +163,20 @@ const SuccessStories = () => {
                                     />
                                 </div>
                                 <div style={{ padding: '2rem' }}>
-                                    <h3 style={{ fontSize: '1.5rem', fontWeight: '900', color: '#0a0a0a', marginBottom: '0.25rem' }}>
+                                    <h3 style={{ fontSize: '1.5rem', fontWeight: '900', color: '#ffffff', marginBottom: '0.25rem' }}>
                                         {story.name}
                                     </h3>
-                                    <p style={{ color: '#ff0033', fontSize: '0.9rem', fontWeight: '700', marginBottom: '1rem' }}>
+                                    <p style={{ color: '#bdbdbd', fontSize: '0.9rem', fontWeight: '700', marginBottom: '1rem' }}>
                                         {story.subtitle}
                                     </p>
-                                    <p style={{ color: '#666', lineHeight: '1.6', marginBottom: '1.5rem', fontStyle: 'italic' }}>
+                                    <p style={{ color: '#9e9e9e', lineHeight: '1.6', marginBottom: '1.5rem', fontStyle: 'italic' }}>
                                         "{story.quote}"
                                     </p>
-                                    <div style={{ display: 'flex', justifyContent: 'space-between', paddingTop: '1rem', borderTop: '1px solid #eee' }}>
+                                    <div style={{ display: 'flex', justifyContent: 'space-between', paddingTop: '1rem', borderTop: '1px solid rgba(255,255,255,0.12)' }}>
                                         {story.stats.map((stat, idx) => (
                                             <div key={idx} style={{ textAlign: 'center' }}>
-                                                <div style={{ fontSize: '1.2rem', fontWeight: '900', color: '#ff0033' }}>{stat.value}</div>
-                                                <div style={{ fontSize: '0.8rem', color: '#999' }}>{stat.label}</div>
+                                                <div style={{ fontSize: '1.2rem', fontWeight: '900', color: '#ffffff' }}>{stat.value}</div>
+                                                <div style={{ fontSize: '0.8rem', color: '#888' }}>{stat.label}</div>
                                             </div>
                                         ))}
                                     </div>
@@ -187,7 +187,7 @@ const SuccessStories = () => {
 
                     {/* Join CTA */}
                     <div style={{ textAlign: 'center', marginTop: '5rem' }}>
-                        <h2 style={{ fontSize: '2rem', fontWeight: '800', marginBottom: '2rem' }}>Ready to start your own story?</h2>
+                        <h2 style={{ fontSize: '2rem', fontWeight: '800', marginBottom: '2rem', color: '#ffffff' }}>Ready to start your own story?</h2>
                         <Link to="/contact" className="btn btn-primary btn-large">
                             Start Transformation
                         </Link>

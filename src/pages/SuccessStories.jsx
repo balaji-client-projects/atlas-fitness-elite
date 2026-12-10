@@ -11,7 +11,7 @@ const SuccessStories = () => {
     const stories = [
         {
             name: "Akhil",
-            image: "/akhil-transformation-hover.jpg",
+            image: "/akhil-transformation-hover.webp",
             subtitle: "98kg to 70kg Transformation",
             quote: "Achieved a pure muscle mass transformation from 98kg to 70kg! The key was a great diet plan and consistent training that completely reshaped my physique.",
             stats: [
@@ -22,7 +22,7 @@ const SuccessStories = () => {
         },
         {
             name: "Manoj",
-            image: "/manoj-transformation1.jpg",
+            image: "/manoj-transformation1.webp",
             subtitle: "Diamond Physique Transformation",
             quote: "Turned my body into a diamond-like structure through pure dedication and hard work. It's been a very successful story of resilience and pushing limits.",
             stats: [
@@ -33,7 +33,7 @@ const SuccessStories = () => {
         },
         {
             name: "Rohan",
-            image: "/rohan-transformation3.jpg",
+            image: "/rohan-transformation3.webp",
             subtitle: "Years of Consistent Focus",
             quote: "Transformed my body through endless years of training. It was all about being consistent, focused, and completely dedicated to this lifestyle.",
             stats: [

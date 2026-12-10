@@ -31,20 +31,20 @@ const Home = () => {
 
     const [akhilHover, setAkhilHover] = useState(false);
     const akhilImages = [
-        '/akhil-transformation-hover.jpg',
-        '/akhil-transformation-3.jpg'
+        '/akhil-transformation-hover.webp',
+        '/akhil-transformation-3.webp'
     ];
 
     const [manojHover, setManojHover] = useState(false);
     const manojImages = [
-        '/manoj-transformation1.jpg',
-        '/manoj-transformation2.jpg'
+        '/manoj-transformation1.webp',
+        '/manoj-transformation2.webp'
     ];
 
     const [rohanHover, setRohanHover] = useState(false);
     const rohanImages = [
-        '/rohan-white.jpg',
-        '/rohan-blue.jpg'
+        '/rohan-white.webp',
+        '/rohan-blue.webp'
     ];
 
     return (
@@ -200,25 +200,25 @@ const Home = () => {
                         {[...Array(3)].map((_, setIndex) => (
                             <div key={setIndex} style={{ display: 'contents' }}>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2623.JPG.jpeg" alt="Atlas Fitness Main Floor" loading="lazy" />
+                                    <img src="/New images/IMG_2623.webp" alt="Atlas Fitness Main Floor" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2627.JPG.jpeg" alt="Cardio & Treadmill Zone" loading="lazy" />
+                                    <img src="/New images/IMG_2627.webp" alt="Cardio & Treadmill Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2632.JPG.jpeg" alt="Cable & Lat Pulldown Area" loading="lazy" />
+                                    <img src="/New images/IMG_2632.webp" alt="Cable & Lat Pulldown Area" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_9954.JPG.jpeg" alt="Power Rack & Squat Station" loading="lazy" />
+                                    <img src="/New images/IMG_9954.webp" alt="Power Rack & Squat Station" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2633.JPG.jpeg" alt="Plate-Loaded Strength Zone" loading="lazy" />
+                                    <img src="/New images/IMG_2633.webp" alt="Plate-Loaded Strength Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2635.JPG.jpeg" alt="Boxing & Conditioning Zone" loading="lazy" />
+                                    <img src="/New images/IMG_2635.webp" alt="Boxing & Conditioning Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2636.JPG.jpeg" alt="Free Weights & Dumbbell Rack" loading="lazy" />
+                                    <img src="/New images/IMG_2636.webp" alt="Free Weights & Dumbbell Rack" loading="lazy" />
                                 </div>
                             </div>
                         ))}
@@ -334,7 +334,7 @@ const Home = () => {
                                 e.currentTarget.style.borderColor = 'transparent';
                             }}
                         >
-                            <img src="/New images/IMG_9954.JPG.jpeg" alt="Power Rack Training" style={{
+                            <img src="/New images/IMG_9954.webp" alt="Power Rack Training" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -361,7 +361,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2623.JPG.jpeg" alt="Gym Floor" style={{
+                            <img src="/New images/IMG_2623.webp" alt="Gym Floor" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -388,7 +388,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2624.JPG.jpeg" alt="Cardio Treadmills" style={{
+                            <img src="/New images/IMG_2624.webp" alt="Cardio Treadmills" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -415,7 +415,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2629.JPG.jpeg" alt="Strength Machines" style={{
+                            <img src="/New images/IMG_2629.webp" alt="Strength Machines" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -442,7 +442,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2632.JPG.jpeg" alt="Cable & Pulldown Zone" style={{
+                            <img src="/New images/IMG_2632.webp" alt="Cable & Pulldown Zone" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -469,7 +469,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2633.JPG.jpeg" alt="Atlas Fitness Equipment" style={{
+                            <img src="/New images/IMG_2633.webp" alt="Atlas Fitness Equipment" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -496,7 +496,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2634.JPG.jpeg" alt="Plate-Loaded Zone" style={{
+                            <img src="/New images/IMG_2634.webp" alt="Plate-Loaded Zone" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -523,7 +523,7 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2635.JPG.jpeg" alt="Boxing & Conditioning" style={{
+                            <img src="/New images/IMG_2635.webp" alt="Boxing & Conditioning" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',

@@ -16,63 +16,63 @@ const Programs = () => {
             title: 'Calisthenics',
             description: 'Take control of your body and build strength with calisthenics training – the art of movement using just your body weight. Whether you\'re a beginner or a pro, our calisthenics classes will help you with both strength and mobility training at the right level.',
             fullContent: 'Master bodyweight exercises including pull-ups, push-ups, dips, muscle-ups, and advanced progressions. Our expert coaches guide you through proper form and progressive overload techniques.',
-            image: '/New images/IMG_9954.JPG.jpeg'
+            image: '/New images/IMG_9954.webp'
         },
         {
             id: 'parkour',
             title: 'Parkour',
             description: 'Perfect for urban fitness enthusiasts, our expert parkour training helps you unleash the strength within. With our parkour classes, you\'ll learn how to move creatively and efficiently, enhancing your agility, balance, and mental sharpness.',
             fullContent: 'Learn vaulting, precision jumps, wall runs, and flowing movement sequences. Build confidence in navigating obstacles and develop functional strength.',
-            image: '/New images/IMG_2635.JPG.jpeg'
+            image: '/New images/IMG_2635.webp'
         },
         {
             id: 'hyrox',
             title: 'Hyrox',
             description: 'Train smarter for functional strength challenges with our Hyrox classes. Whether preparing to compete or just pushing your limits, our sessions are designed to build your endurance fitness and provide functional strength training in a supportive environment.',
             fullContent: 'Prepare for the ultimate fitness race combining running and functional workouts. Train with SkiErg, sled push/pull, burpees, rowing, and more.',
-            image: '/New images/IMG_2627.JPG.jpeg'
+            image: '/New images/IMG_2627.webp'
         },
         {
             id: 'strength',
             title: 'Strength & Conditioning',
             description: 'Build muscle, boost endurance, and elevate your athletic performance with our personalized strength training and conditioning workouts. From increasing strength to improving overall fitness, our programs are tailored to your pace and designed to help you unlock your potential.',
             fullContent: 'Olympic lifts, powerlifting, hypertrophy training, and metabolic conditioning. Progressive programming with regular assessments and personalized adjustments.',
-            image: '/New images/IMG_2623.JPG.jpeg'
+            image: '/New images/IMG_2623.webp'
         },
         {
             id: 'ocr',
             title: 'OCR (Obstacle Course Racing)',
             description: 'Get ready to conquer any challenge with our expert OCR training! Our endurance obstacle training combines strength, stamina, and technique to help you dominate tough courses and boost your resilience at your pace.',
             fullContent: 'Train for Spartan Race, Tough Mudder, and similar events. Master rope climbs, cargo nets, wall climbs, and endurance running.',
-            image: '/New images/IMG_2632.JPG.jpeg'
+            image: '/New images/IMG_2632.webp'
         },
         {
             id: 'flexibility',
             title: 'Flexibility',
             description: 'Move better, feel better. Our flexibility training sessions help improve your range of motion, lower your injury risk, and boost overall performance. Get loose and level up with our stretching exercises and mobility classes.',
             fullContent: 'Dynamic and static stretching, yoga-inspired flows, foam rolling techniques, and mobility drills for improved performance and recovery.',
-            image: '/New images/IMG_2636.JPG.jpeg'
+            image: '/New images/IMG_2636.webp'
         },
         {
             id: 'inversions',
             title: 'Inversions',
             description: 'Turn your fitness routine upside down! Our inversion training builds serious core strength and improves your balance while adding a fun, challenging twist to your workouts. It\'s perfect for anyone ready to dive into advanced calisthenics.',
             fullContent: 'Handstands, headstands, forearm stands, and advanced progressions. Build shoulder strength and body awareness through controlled inversions.',
-            image: '/New images/IMG_2633.JPG.jpeg'
+            image: '/New images/IMG_2633.webp'
         },
         {
             id: 'tumbling',
             title: 'Tumbling',
             description: 'Master dynamic movement with our tumbling classes. Perfect for all ages, our sessions help improve your coordination, balance, and body awareness through acrobatic fitness and gymnastics training with the help of experts.',
             fullContent: 'Rolls, cartwheels, handsprings, and aerial skills. Safe progression with proper spotting and technique coaching.',
-            image: '/New images/IMG_2634.JPG.jpeg'
+            image: '/New images/IMG_2634.webp'
         },
         {
             id: 'kids-parkour',
             title: 'Kids Parkour',
             description: 'Give your child the gift of movement with our kids parkour classes. Designed for kids of all levels of fitness. These children fitness classes focus on building motor skills, confidence, and youth agility training. And all this happens in a safe environment.',
             fullContent: 'Age-appropriate parkour fundamentals, games, obstacle courses, and movement challenges. Build confidence and physical literacy in a fun, safe setting.',
-            image: '/New images/IMG_2629.JPG.jpeg'
+            image: '/New images/IMG_2629.webp'
         }
     ];
 

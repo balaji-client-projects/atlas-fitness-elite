@@ -15,7 +15,7 @@ const Facilities = () => {
     const equipment = [
         {
             name: 'Free Weights & Dumbbells',
-            image: '/New images/IMG_2636.JPG.jpeg',
+            image: '/New images/IMG_2636.webp',
             description: 'Complete range from 5 lbs to 100 lbs',
             benefits: [
                 'Build muscle mass and strength',
@@ -28,7 +28,7 @@ const Facilities = () => {
         },
         {
             name: 'Cardio Zone - Treadmills',
-            image: '/New images/IMG_2627.JPG.jpeg',
+            image: '/New images/IMG_2627.webp',
             description: 'State-of-the-art running machines with digital tracking',
             benefits: [
                 'Improve cardiovascular health',
@@ -41,7 +41,7 @@ const Facilities = () => {
         },
         {
             name: 'Cable Machines & Functional Trainers',
-            image: '/New images/IMG_2632.JPG.jpeg',
+            image: '/New images/IMG_2632.webp',
             description: 'Multi-functional pulley systems for versatile training',
             benefits: [
                 'Constant tension on muscles',
@@ -54,7 +54,7 @@ const Facilities = () => {
         },
         {
             name: 'Power Racks & Squat Cages',
-            image: '/New images/IMG_9954.JPG.jpeg',
+            image: '/New images/IMG_9954.webp',
             description: 'Heavy-duty strength training stations with safety features',
             benefits: [
                 'Build maximum strength safely',
@@ -67,7 +67,7 @@ const Facilities = () => {
         },
         {
             name: 'Rowing Machines (Ergs)',
-            image: '/New images/IMG_2629.JPG.jpeg',
+            image: '/New images/IMG_2629.webp',
             description: 'Full-body cardio and strength training equipment',
             benefits: [
                 'Engage 85% of body muscles',
@@ -80,7 +80,7 @@ const Facilities = () => {
         },
         {
             name: 'Leg Press & Lower Body Machines',
-            image: '/New images/IMG_2634.JPG.jpeg',
+            image: '/New images/IMG_2634.webp',
             description: 'Specialized equipment for powerful leg development',
             benefits: [
                 'Build strong, muscular legs',
@@ -93,7 +93,7 @@ const Facilities = () => {
         },
         {
             name: 'Olympic Barbells & Plates',
-            image: '/New images/IMG_2628.JPG.jpeg',
+            image: '/New images/IMG_2628.webp',
             description: 'Professional-grade barbells and bumper plates',
             benefits: [
                 'Build explosive strength',
@@ -106,7 +106,7 @@ const Facilities = () => {
         },
         {
             name: 'Battle Ropes & Functional Equipment',
-            image: '/New images/IMG_2635.JPG.jpeg',
+            image: '/New images/IMG_2635.webp',
             description: 'Dynamic training tools for functional fitness',
             benefits: [
                 'High-intensity calorie burn',
@@ -119,7 +119,7 @@ const Facilities = () => {
         },
         {
             name: 'Benches & Lifting Platforms',
-            image: '/New images/IMG_2630.JPG.jpeg',
+            image: '/New images/IMG_2630.webp',
             description: 'Adjustable benches and rubber lifting platforms',
             benefits: [
                 'Versatile exercise options',
@@ -132,7 +132,7 @@ const Facilities = () => {
         },
         {
             name: 'Resistance Bands & Mobility Tools',
-            image: '/New images/IMG_2631.JPG.jpeg',
+            image: '/New images/IMG_2631.webp',
             description: 'Recovery and flexibility enhancement equipment',
             benefits: [
                 'Improve flexibility and mobility',
@@ -330,7 +330,7 @@ const Facilities = () => {
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '4rem', alignItems: 'center' }}>
                         <div>
                             <img
-                                src="/cafe-machines.jpg"
+                                src="/cafe-machines.webp"
                                 alt="Atlas Fuel & Recovery Café"
                                 style={{
                                     width: '100%',

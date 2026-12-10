@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Salad, Shirt, KeyRound, Activity, Trophy, Utensils, Dumbbell, Ticket, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -257,96 +257,139 @@ const Membership = () => {
                 </div>
             </section>
 
-            {/* Add-Ons & Services */}
-            <section className="addons-section">
+            {/* Recovery Section */}
+            <section className="mem-section">
                 <div className="container">
-                    <div className="section-header reveal">
-                        <h2 className="section-title">Add-Ons &amp; Services</h2>
-                        <p className="section-subtitle">Enhance Your Membership</p>
+                    <div className="mem-plans-header reveal">
+                        <h2 className="mem-plans-title">Recovery</h2>
+                        <p className="mem-plans-sub">
+                            Train hard, recover harder. Sauna and red light therapy are part of
+                            memberships from 4 months. Ice bath is a separate, pay-per-use experience.
+                        </p>
                     </div>
 
-                    <div className="addons-grid reveal">
-                        <div className="addon-card">
-                            <div className="addon-icon"><Salad size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Nutrition Consult</h3>
-                            <p className="addon-description">
-                                Personalized meal plans and dietary guidance - ₹3,999/month,
-                                Specialized nutritionist consultation, personalized meal plans and dietary guidance
+                    <div className="mem-recovery-grid reveal">
+                        <div className="mem-recovery-cell">
+                            <span className="mem-pill-tag">INCLUDED FROM 4 MONTHS</span>
+                            <h3 className="mem-cell-title">Japanese-style sauna</h3>
+                            <p className="mem-cell-text">
+                                One free session every month of your plan. A 4-month plan gives you
+                                4 sessions, a 12-month plan gives you 12.
                             </p>
                         </div>
 
-                        <div className="addon-card">
-                            <div className="addon-icon"><Shirt size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Merchandise</h3>
-                            <p className="addon-description">
-                                Branded apparel, shaker bottles, and gym gear available at reception
+                        <div className="mem-recovery-cell">
+                            <span className="mem-pill-tag">INCLUDED FROM 4 MONTHS</span>
+                            <h3 className="mem-cell-title">Red light therapy</h3>
+                            <p className="mem-cell-text">
+                                Session allowance grows with your plan, and is unlimited on the
+                                24-month membership.
                             </p>
                         </div>
 
-                        <div className="addon-card">
-                            <div className="addon-icon"><KeyRound size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Locker Rental</h3>
-                            <p className="addon-description">
-                                Secure personal locker for 24/7 access
-                            </p>
-                        </div>
-
-                        <div className="addon-card">
-                            <div className="addon-icon"><Activity size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Specialized Classes</h3>
-                            <p className="addon-description">
-                                Exclusive workshops, masterclasses, and guest instructor sessions
-                            </p>
-                        </div>
-
-                        <div className="addon-card">
-                            <div className="addon-icon"><Trophy size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Transformation Challenge</h3>
-                            <p className="addon-description">
-                                8-week intensive program with coaching and tracking.
-                            </p>
-                        </div>
-
-                        <div className="addon-card">
-                            <div className="addon-icon"><Utensils size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Atlas Desi Fuel</h3>
-                            <p className="addon-description">
-                                <strong>Ghar ka Khana, Videshi Macros:</strong> Subscription-based Desi Tiffin service. Protein-rich Roti, Dal, and Masala Oats crafted by nutritionists.
-                            </p>
-                        </div>
-
-                        <div className="addon-card">
-                            <div className="addon-icon"><Dumbbell size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Personal Training 1-on-1</h3>
-                            <p className="addon-description">
-                                Dedicated coaching sessions to fast-track your goals.
-                            </p>
-                        </div>
-
-                        <div className="addon-card">
-                            <div className="addon-icon"><Ticket size={28} strokeWidth={1.75} /></div>
-                            <h3 className="addon-name">Guest Access</h3>
-                            <p className="addon-description">
-                                Bring a friend or family member to train with you.
+                        <div className="mem-recovery-cell">
+                            <span className="mem-pill-tag">SEPARATE PACKAGE</span>
+                            <h3 className="mem-cell-title">Ice bath</h3>
+                            <div className="mem-ice-price-row">
+                                <span className="mem-ice-price">₹1,100</span>
+                                <span className="mem-ice-unit">per session + GST</span>
+                            </div>
+                            <p className="mem-cell-text">
+                                Available to every member and not included in any membership plan.
+                                Book at reception.
                             </p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section className="cta-section">
+            {/* Enhance Your Membership Section */}
+            <section className="mem-section mem-section--border-top">
                 <div className="container">
-                    <div className="cta-content reveal">
-                        <h2 className="cta-title">Ready to Commit to Your Health?</h2>
-                        <p className="cta-text">
-                            Start with a free trial session or speak with our membership advisors to find the perfect plan for your goals.
+                    <div className="mem-plans-header reveal">
+                        <h2 className="mem-plans-title">Enhance your membership</h2>
+                        <p className="mem-plans-sub">
+                            Optional extras to get more from your training.
                         </p>
-                        <div className="cta-buttons">
-                            <Link to="/contact" className="btn btn-primary btn-large">
-                                Claim Free Trial
+                    </div>
+
+                    <div className="mem-enhance-grid reveal">
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Personal Training 1-on-1</h3>
+                            <p className="mem-cell-text">
+                                Dedicated coaching sessions to fast-track your goals.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Nutrition Consult</h3>
+                            <p className="mem-cell-text">
+                                Specialised nutritionist consultation with personalised meal plans and
+                                dietary guidance. ₹3,999 per month.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Transformation Challenge</h3>
+                            <p className="mem-cell-text">
+                                8-week intensive programme with coaching and tracking.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Atlas Desi Fuel</h3>
+                            <p className="mem-cell-text">
+                                Ghar ka Khana, Videshi Macros. A subscription desi tiffin service with
+                                protein-rich roti, dal and masala oats crafted by nutritionists.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Specialized Classes</h3>
+                            <p className="mem-cell-text">
+                                Exclusive workshops, masterclasses and guest instructor sessions.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Locker Rental</h3>
+                            <p className="mem-cell-text">
+                                A secure personal locker with 24/7 access.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Guest Access</h3>
+                            <p className="mem-cell-text">
+                                Bring a friend or family member to train with you.
+                            </p>
+                        </div>
+
+                        <div className="mem-enhance-cell">
+                            <h3 className="mem-cell-title">Merchandise</h3>
+                            <p className="mem-cell-text">
+                                Branded apparel, shaker bottles and gym gear, available at reception.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Bottom CTA */}
+            <section className="mem-cta-section">
+                <div className="container">
+                    <div className="mem-cta-inner reveal">
+                        <h2 className="mem-cta-title">Ready to get started?</h2>
+                        <p className="mem-cta-sub">
+                            Join Atlas Fitness Elite today. Walk in, or write to us and we&apos;ll
+                            set up your membership.
+                        </p>
+                        <div className="mem-cta-buttons">
+                            <Link to="/contact" className="mem-cta-btn mem-cta-btn--primary">
+                                Join now
                             </Link>
-                            <Link to="/contact" className="btn btn-outline btn-large">
-                                Speak With Advisor
+                            <Link to="/contact" className="mem-cta-btn">
+                                Book free trial
                             </Link>
                         </div>
                     </div>

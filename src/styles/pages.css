@@ -1103,10 +1103,7 @@
     gap: 1.25rem;
 }
 
-.mem-grid--3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
+.mem-grid--3,
 .mem-grid--4 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
 }

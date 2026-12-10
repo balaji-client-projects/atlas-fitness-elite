@@ -9,7 +9,7 @@ const Footer = () => {
                     <div className="footer-section">
                         <h3 className="footer-title">
                             <img
-                                src="/footer-logo.png"
+                                src="/atlas-logo.png"
                                 alt="Atlas Fitness Elite"
                                 style={{
                                     height: '100px',

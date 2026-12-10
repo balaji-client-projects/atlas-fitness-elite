@@ -164,12 +164,10 @@ a {
     height: 50px;
     width: auto;
     object-fit: contain;
-    filter: grayscale(100%) brightness(1.1);
     transition: all var(--transition-normal);
 }
 
 .logo-image:hover {
-    filter: grayscale(100%) brightness(1.25);
     transform: scale(1.03);
 }
 
@@ -183,7 +181,7 @@ a {
 }
 
 .logo-accent {
-    color: var(--color-gray-400);
+    color: #ff0033;
 }
 
 .nav-links {
@@ -747,7 +745,7 @@ a {
 }
 
 .footer-title .logo-accent {
-    color: #ffffff;
+    color: #ff0033;
 }
 
 .footer-text {

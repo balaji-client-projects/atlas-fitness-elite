@@ -206,16 +206,19 @@ const Home = () => {
                                     <img src="/New images/IMG_2627.webp" alt="Cardio & Treadmill Zone" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2632.webp" alt="Cable & Lat Pulldown Area" loading="lazy" />
+                                    <img src="/New images/featured-1.jpg" alt="Atlas Fitness Member" loading="lazy" style={{ objectPosition: 'center 20%' }} />
                                 </div>
                                 <div className="slider-item">
                                     <img src="/New images/IMG_9954.webp" alt="Power Rack & Squat Station" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
-                                    <img src="/New images/IMG_2633.webp" alt="Plate-Loaded Strength Zone" loading="lazy" />
+                                    <img src="/New images/featured-2.jpg" alt="Atlas Fitness Ceiling Logo" loading="lazy" />
                                 </div>
                                 <div className="slider-item">
                                     <img src="/New images/IMG_2635.webp" alt="Boxing & Conditioning Zone" loading="lazy" />
+                                </div>
+                                <div className="slider-item">
+                                    <img src="/New images/featured-3.jpg" alt="Atlas Fitness Athlete" loading="lazy" style={{ objectPosition: 'center 20%' }} />
                                 </div>
                                 <div className="slider-item">
                                     <img src="/New images/IMG_2636.webp" alt="Free Weights & Dumbbell Rack" loading="lazy" />
@@ -442,7 +445,35 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2632.webp" alt="Cable & Pulldown Zone" style={{
+                            <img src="/New images/featured-1.jpg" alt="Atlas Fitness Member" style={{
+                                width: '100%',
+                                height: '100%',
+                                objectFit: 'cover',
+                                objectPosition: 'center 20%',
+                                transition: 'all 0.4s ease'
+                            }} />
+                        </div>
+                        <div
+                            className="instagram-gallery-item"
+                            style={{
+                                aspectRatio: '1/1',
+                                borderRadius: '12px',
+                                overflow: 'hidden',
+                                cursor: 'pointer',
+                                position: 'relative'
+                            }}
+                            onMouseEnter={(e) => {
+                                const img = e.currentTarget.querySelector('img');
+                                img.style.transform = 'scale(1.1)';
+                                img.style.filter = 'brightness(0.8)';
+                            }}
+                            onMouseLeave={(e) => {
+                                const img = e.currentTarget.querySelector('img');
+                                img.style.transform = 'scale(1)';
+                                img.style.filter = 'brightness(1)';
+                            }}
+                        >
+                            <img src="/New images/featured-2.jpg" alt="Atlas Fitness Emblem" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
@@ -469,37 +500,11 @@ const Home = () => {
                                 img.style.filter = 'brightness(1)';
                             }}
                         >
-                            <img src="/New images/IMG_2633.webp" alt="Atlas Fitness Equipment" style={{
+                            <img src="/New images/featured-3.jpg" alt="Atlas Fitness Athlete" style={{
                                 width: '100%',
                                 height: '100%',
                                 objectFit: 'cover',
-                                transition: 'all 0.4s ease'
-                            }} />
-                        </div>
-                        <div
-                            className="instagram-gallery-item"
-                            style={{
-                                aspectRatio: '1/1',
-                                borderRadius: '12px',
-                                overflow: 'hidden',
-                                cursor: 'pointer',
-                                position: 'relative'
-                            }}
-                            onMouseEnter={(e) => {
-                                const img = e.currentTarget.querySelector('img');
-                                img.style.transform = 'scale(1.1)';
-                                img.style.filter = 'brightness(0.8)';
-                            }}
-                            onMouseLeave={(e) => {
-                                const img = e.currentTarget.querySelector('img');
-                                img.style.transform = 'scale(1)';
-                                img.style.filter = 'brightness(1)';
-                            }}
-                        >
-                            <img src="/New images/IMG_2634.webp" alt="Plate-Loaded Zone" style={{
-                                width: '100%',
-                                height: '100%',
-                                objectFit: 'cover',
+                                objectPosition: 'center 20%',
                                 transition: 'all 0.4s ease'
                             }} />
                         </div>

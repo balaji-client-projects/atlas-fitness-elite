@@ -970,3 +970,334 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* ====================================
+   MEMBERSHIP REDESIGN (EDITORIAL)
+   ==================================== */
+.mem-hero {
+    background: #000000;
+    padding: 11rem 0 3.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mem-hero-inner {
+    max-width: 780px;
+}
+
+.mem-eyebrow {
+    font-family: var(--font-primary);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #777777;
+    margin-bottom: 1rem;
+}
+
+.mem-hero-title {
+    font-family: var(--font-primary);
+    font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.mem-hero-sub {
+    font-family: var(--font-secondary);
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: #888888;
+    max-width: 500px;
+    margin-bottom: 2.25rem;
+}
+
+.mem-hero-btn {
+    display: inline-block;
+    padding: 0.82rem 1.85rem;
+    background: #ffffff;
+    color: #000000;
+    border-radius: 9999px;
+    font-family: var(--font-primary);
+    font-size: 0.88rem;
+    font-weight: 700;
+    transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.mem-hero-btn:hover {
+    background: #e5e5e5;
+    transform: translateY(-1px);
+}
+
+.mem-highlights-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4.5rem;
+    padding-top: 2.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mem-strip-title {
+    font-family: var(--font-primary);
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.25rem;
+}
+
+.mem-strip-sub {
+    font-family: var(--font-secondary);
+    font-size: 0.8rem;
+    color: #777777;
+}
+
+.mem-plans-section {
+    background: #000000;
+    padding: 4.5rem 0 5.5rem;
+}
+
+.mem-plans-header {
+    margin-bottom: 3rem;
+}
+
+.mem-plans-title {
+    font-family: var(--font-primary);
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+}
+
+.mem-plans-sub {
+    font-family: var(--font-secondary);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: #888888;
+    max-width: 520px;
+}
+
+.mem-tier-block {
+    margin-bottom: 3.75rem;
+}
+
+.mem-tier-block:last-child {
+    margin-bottom: 0;
+}
+
+.mem-tier-label {
+    font-family: var(--font-primary);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #777777;
+    margin-bottom: 1.25rem;
+}
+
+.mem-grid {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.mem-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mem-grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.mem-card {
+    background: #080808;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 14px;
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    transition: border-color var(--transition-normal), transform var(--transition-normal);
+}
+
+.mem-card:hover {
+    border-color: rgba(255, 255, 255, 0.32);
+}
+
+.mem-card--popular {
+    border: 1.5px solid #ffffff;
+}
+
+.mem-card--popular:hover {
+    border-color: #ffffff;
+}
+
+.mem-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: #e11d1d;
+    color: #ffffff;
+    font-family: var(--font-primary);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.75rem;
+    border-radius: 9999px;
+    margin-bottom: 0.9rem;
+}
+
+.mem-card-duration {
+    font-family: var(--font-primary);
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #9e9e9e;
+    margin-bottom: 0.65rem;
+}
+
+.mem-card-price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.45rem;
+}
+
+.mem-card-price {
+    font-family: var(--font-primary);
+    font-size: 2.15rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.mem-card-gst {
+    font-family: var(--font-secondary);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #9e9e9e;
+    letter-spacing: 0.04em;
+}
+
+.mem-card-per-month {
+    font-family: var(--font-secondary);
+    font-size: 0.78rem;
+    color: #777777;
+    margin-top: 0.3rem;
+}
+
+.mem-card-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.09);
+    margin: 1.25rem 0;
+}
+
+.mem-card-note {
+    font-family: var(--font-secondary);
+    font-size: 0.8rem;
+    line-height: 1.55;
+    color: #777777;
+    margin-bottom: 1.5rem;
+}
+
+.mem-card-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.mem-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+}
+
+.mem-feature-check {
+    color: #ffffff;
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.mem-feature-title {
+    font-family: var(--font-secondary);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #e5e5e5;
+    line-height: 1.35;
+}
+
+.mem-feature-sub {
+    font-family: var(--font-secondary);
+    font-size: 0.76rem;
+    color: #777777;
+    line-height: 1.45;
+    margin-top: 2px;
+}
+
+.mem-card-cta-wrap {
+    margin-top: auto;
+    padding-top: 0.75rem;
+}
+
+.mem-card-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0.72rem 1.25rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: transparent;
+    color: #ffffff;
+    font-family: var(--font-primary);
+    font-size: 0.84rem;
+    font-weight: 600;
+    transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.mem-card-btn:hover {
+    background: #ffffff;
+    color: #000000;
+    border-color: #ffffff;
+}
+
+.mem-card-btn--primary {
+    background: #ffffff;
+    color: #000000;
+    border-color: #ffffff;
+    font-weight: 700;
+}
+
+.mem-card-btn--primary:hover {
+    background: #e5e5e5;
+    border-color: #e5e5e5;
+}
+
+@media (max-width: 1100px) {
+    .mem-grid--4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mem-grid--3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mem-highlights-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .mem-hero {
+        padding: 8.5rem 0 2.5rem;
+    }
+
+    .mem-grid--4,
+    .mem-grid--3,
+    .mem-highlights-strip {
+        grid-template-columns: 1fr;
+    }
+}

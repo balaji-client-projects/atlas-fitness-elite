@@ -36,9 +36,6 @@ const Navbar = () => {
                         <Link to="/about" className={`nav-link ${isActive('/about') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
                             About Us
                         </Link>
-                        <Link to="/programs" className={`nav-link ${isActive('/programs') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
-                            Programs
-                        </Link>
                         <Link to="/facilities" className={`nav-link ${isActive('/facilities') ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
                             Facilities
                         </Link>

@@ -115,11 +115,11 @@ const Contact = () => {
                                 <div className="info-content">
                                     <h4>Operating Hours</h4>
                                     <p>
-                                        <strong>Monday - Friday:</strong> 5:00 AM - 11:00 PM
+                                        <strong>Monday - Friday:</strong> 5:00 AM - 10:00 PM
                                         <br />
-                                        <strong>Saturday:</strong> 5:00 AM - 11:00 PM
+                                        <strong>Saturday:</strong> 5:00 AM - 10:00 PM
                                         <br />
-                                        <strong>Sunday:</strong> 5:00 AM - 6:00 PM
+                                        <strong>Sunday:</strong> 5:00 AM - 10:00 PM
                                     </p>
                                 </div>
                             </div>

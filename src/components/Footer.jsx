@@ -110,9 +110,9 @@ const Footer = () => {
                             <li style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
                                 <Clock size={16} style={{ marginTop: '4px', flexShrink: 0, color: '#bdbdbd' }} />
                                 <span>
-                                    Mon-Fri: 5:00 AM - 11:00 PM<br />
-                                    Sat: 5:00 AM - 11:00 PM<br />
-                                    Sun: 5:00 AM - 6:00 PM
+                                    Mon-Fri: 5:00 AM - 10:00 PM<br />
+                                    Sat: 5:00 AM - 10:00 PM<br />
+                                    Sun: 5:00 AM - 10:00 PM
                                 </span>
                             </li>
                         </ul>

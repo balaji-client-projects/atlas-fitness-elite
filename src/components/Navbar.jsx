@@ -47,15 +47,15 @@ const Navbar = () => {
                         </Link>
                     </div>
                     <div className="nav-actions">
-                        <Link to="/contact" className="btn btn-primary nav-desktop-cta">
-                            Join now
-                        </Link>
                         <img
                             src="/nav-qr.png"
                             alt="Scan QR Code"
                             className="nav-qr-code"
                             title="Scan QR Code"
                         />
+                        <Link to="/contact" className="btn btn-primary nav-desktop-cta">
+                            Join now
+                        </Link>
                         <button
                             className={`mobile-menu-toggle ${isMobileMenuOpen ? 'active' : ''}`}
                             id="mobileMenuToggle"
